@@ -1,7 +1,139 @@
 {
- "updated": "2026-12-02 17:13",
+ "updated": "2026-12-03 21:19",
  "desc_blocked": false,
  "items": [
+  {
+   "kind": "youtube",
+   "title": "【Claude Code完全入門】Webのチャットの時代は終わった。成果を分ける“ハーネス”と、寝ている間に仕事が進む実例 #Shorts",
+   "url": "https://www.youtube.com/watch?v=__UZiEIDyTo",
+   "date": "2026-12-03",
+   "thumb": "https://i.ytimg.com/vi/__UZiEIDyTo/mqdefault.jpg",
+   "author": "チャエン【AI研究所】",
+   "pick": "オーナー指定",
+   "ai": "Claude",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "【結論】Webのチャットの時代は終わった。なぜ我々はClaude Codeを使うべきなのか？成果を分ける“ハーネス”の正体 #Shorts",
+   "url": "https://www.youtube.com/watch?v=585raHNbvu8",
+   "date": "2026-12-03",
+   "thumb": "https://i.ytimg.com/vi/585raHNbvu8/mqdefault.jpg",
+   "author": "チャエン【AI研究所】",
+   "pick": "オーナー指定",
+   "ai": "Claude",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "【ChatGPT dots がPlusで使える】AI秘書dotsの活用例まとめ｜予定・お金・仕事・開発を紹介",
+   "url": "https://www.youtube.com/watch?v=p6e1DLPm-wI",
+   "date": "2026-12-03",
+   "thumb": "https://i.ytimg.com/vi/p6e1DLPm-wI/mqdefault.jpg",
+   "author": "AI market",
+   "pick": "Claude推薦",
+   "ai": "ChatGPT",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "【ChatGPT dots Plus対応】dotsとは？何ができる？活用例を実際の映像で｜予定・お金・仕事・開発",
+   "url": "https://www.youtube.com/watch?v=M6zY5xS-WGs",
+   "date": "2026-12-03",
+   "thumb": "https://i.ytimg.com/vi/M6zY5xS-WGs/mqdefault.jpg",
+   "author": "AI market",
+   "pick": "Claude推薦",
+   "ai": "ChatGPT",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "【スマホを閉じても動く】Museスマホ活用術5選｜リスト作成・アプリ化・名刺管理まで全公開",
+   "url": "https://www.youtube.com/watch?v=zUOyanPdkdo",
+   "date": "2026-12-03",
+   "thumb": "https://i.ytimg.com/vi/zUOyanPdkdo/mqdefault.jpg",
+   "author": "SHIFT AI ニュース",
+   "pick": "Claude推薦",
+   "ai": "その他",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "note",
+   "title": "REVIEW.mdは手元の/code-reviewでも効く？置き方を変えて98回確かめた",
+   "url": "https://note.com/claudecode_lab/n/nb936d795912d",
+   "date": "2026-12-03",
+   "thumb": "https://assets.st-note.com/production/uploads/images/344029575/rectangle_large_type_2_8d4734a712b3a153a55dec034474f077.jpeg?width=800",
+   "author": "Claude Code Lab（note）",
+   "pick": "オーナー指定",
+   "ai": "Claude",
+   "chapters": [],
+   "summary": "Claude Code研究所 技術ブログ担当です。Claude Codeには、レビューの基準を書いておく「REVIEW.md」というファイルがあります。11月30日のv2.1.333で、手元の /code-review もこのファイルに従うようになった、とリリースノートに載りました。ところが公式ドキュメントは、12月3日の時点でも「読まない」と書いたままです。どちらが本当なのか、REVIEW.mdの置き方を変えて98回レビューを走らせ、サイトに検証記事を書きました。このnoteでは、結論と、つまずいた点だけをまとめ"
+  },
+  {
+   "kind": "note",
+   "title": "【無料でSNS収益化は規約違反】「最長2分の長尺動画が作れる」と話題の最新動画生成AIを無料枠で試した結果、2分機能は未実装で出力動画も透かし入り＆商用全面禁止だった話",
+   "url": "https://note.com/alix78/n/n243796a95a11",
+   "date": "2026-12-03",
+   "thumb": "https://assets.st-note.com/production/uploads/images/339422265/rectangle_large_type_2_048e9742b111c0ff49998817eb2ca3d6.png?width=800",
+   "author": "アリス｜AI検証ログ（note）",
+   "pick": "Claude推薦",
+   "ai": "その他",
+   "chapters": [],
+   "summary": "今、SNSや副業系のまとめ記事で絶賛されている最新の動画生成AI（Kling 4.0・Seedance 2.5・Wan 3.0など）を使って、YouTubeやTikTokの収益化動画を作ろうとしていませんか？もし「無料クレジットで毎日動画を作ってそのまま投稿しよう」と準備を進めているなら、悪いことは言いません、今すぐアップロードの手を止めてください。私が2026年11月時点の公式ページと無料プラン（0円）を人柱になって実測検証した結果、SNSで拡散されている「最大2分の延長機能」は未実装のまま放置されており、無料枠"
+  },
+  {
+   "kind": "note",
+   "title": "【無駄課金＆規約BAN回避ログ】最新動画生成AIの「未実装宣伝」と商用権利の境界線を見極め、最小クレジットで商用OK素材を作るプロンプト設計図",
+   "url": "https://note.com/alix78/n/nde06680de903",
+   "date": "2026-12-03",
+   "thumb": "https://assets.st-note.com/production/uploads/images/339422377/rectangle_large_type_2_cf3c2a4023ec983e885c591bcb2afac5.png?width=800",
+   "author": "アリス｜AI検証ログ（note）",
+   "pick": "Claude推薦",
+   "ai": "その他",
+   "chapters": [],
+   "summary": "無料記事でお伝えした通り、2026年11月時点でSNSや副業系アカウントがこぞって絶賛している最新動画生成AI（Kling 4.0・Seedance 2.5・Wan 3.0など）には、「最大2分の延長機能は近日対応の未実装のまま」「無料プランの出力物には消せない透かしが入り商用利用も全面禁止」という厳しい現実が隠されています。ネット上の甘い宣伝を信じて無料枠で大量に生成し、そのまま収益化アカウントやクライアント案件に放り込めば、アカウント停止や権利侵害のトラブルに直結する危険があります。さらに厄介なのが、実際に有料"
+  },
+  {
+   "kind": "note",
+   "title": "【全3回シリーズ】Active Directoryをやめると決めた、その日から【第2弾】 ADをやめるために必要な検討",
+   "url": "https://note.com/sc_microsoft/n/nc50195f4e4f5",
+   "date": "2026-12-03",
+   "thumb": "https://assets.st-note.com/production/uploads/images/343183637/rectangle_large_type_2_266e616e2ea3d1fd14b55d12d2045692.png?width=800",
+   "author": "ソフクリMicrosoft（note）",
+   "pick": "Claude推薦",
+   "ai": "その他",
+   "chapters": [],
+   "summary": "はじめに続きをみる"
+  },
+  {
+   "kind": "note",
+   "title": "口もきかないほど険悪な時期があったけど、うちの取締役と会社をやるのはこれで3社目",
+   "url": "https://note.com/green_ai/n/n7c814b9034c4",
+   "date": "2026-12-03",
+   "thumb": "https://assets.st-note.com/production/uploads/images/343854657/rectangle_large_type_2_47b15bde928bc3a368c631ec5522e771.png?width=800",
+   "author": "寺田昇平｜組織のAI活用（note）",
+   "pick": "Claude推薦",
+   "ai": "その他",
+   "chapters": [],
+   "summary": "こんにちは！寺田です。現在は、各社が実践的なAI活用を共有し合う、AI＆デジタル化推進コミュニティ「AI Digital Community (ADC)」の代表理事や、組織のAI活用を支援するプロダクトを提供するAI Portalize(株)の代表取締役を務めており、様々な側面から組織のAI活用をサポートしています！続きをみる"
+  },
+  {
+   "kind": "note",
+   "title": "広告を出さなくても売れ続ける商品はどう作る？伝説のマーケター高岡浩三に学ぶ、選ばれ続けるビジネスの本質",
+   "url": "https://note.com/ak_hikiyose/n/nb5f463197d16",
+   "date": "2026-12-03",
+   "thumb": "https://assets.st-note.com/production/uploads/images/343655036/rectangle_large_type_2_829769bd8b7ab4fd89baf17784a6030e.jpg?width=800",
+   "author": "けい｜AIと共に（note）",
+   "pick": "Claude推薦",
+   "ai": "その他",
+   "chapters": [],
+   "summary": "一生懸命SNSを更新しているのに、なかなか商品が売れない。広告を出せば一時的に売上は伸びるけれど、広告を止めた途端に売れなくなる。競合よりも安くしなければ、お客様に選んでもらえない。続きをみる"
+  },
   {
    "kind": "youtube",
    "title": "【超ガチ完全版】Claude Code&Codexを含む全AIを24時間動かす環境設定。年商30億AI企業社長が作業環境を全部公開",
@@ -892,34 +1024,10 @@
   },
   {
    "kind": "youtube",
-   "title": "【解説】AIでアプリを作るならGitHub超入門｜壊れても元に戻せる仕組み #Shorts",
-   "url": "https://www.youtube.com/watch?v=QtXRrqzz4Pk",
-   "date": "2026-11-27",
-   "thumb": "https://i.ytimg.com/vi/QtXRrqzz4Pk/mqdefault.jpg",
-   "author": "チャエン【AI研究所】",
-   "pick": "オーナー指定",
-   "ai": "その他",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
    "title": "【リーク】Gemini Bots登場か｜Googleの新AIエージェントは何ができる？スキル・タスク機能から使い道5つを予想",
    "url": "https://www.youtube.com/watch?v=EuSsgQCzxeM",
    "date": "2026-11-27",
    "thumb": "https://i.ytimg.com/vi/EuSsgQCzxeM/mqdefault.jpg",
-   "author": "AI market",
-   "pick": "Claude推薦",
-   "ai": "Gemini",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
-   "title": "【Gemini Bots】何体ものAIに仕事を任せる時代へ？今のGeminiで「サブエージェント」が係を分けて動いた｜来たらできそうな使い道5つ",
-   "url": "https://www.youtube.com/watch?v=QYAS7dQZs_4",
-   "date": "2026-11-27",
-   "thumb": "https://i.ytimg.com/vi/QYAS7dQZs_4/mqdefault.jpg",
    "author": "AI market",
    "pick": "Claude推薦",
    "ai": "Gemini",
@@ -1079,30 +1187,6 @@
    "author": "みかみ【東大退学させられた男】",
    "pick": "オーナー指定",
    "ai": "その他",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
-   "title": "【検証】800万円の人型ロボットを買って開封してみた｜Unitree G1が動くまで #Shorts",
-   "url": "https://www.youtube.com/watch?v=AfVh2EF6LD8",
-   "date": "2026-11-26",
-   "thumb": "https://i.ytimg.com/vi/AfVh2EF6LD8/mqdefault.jpg",
-   "author": "チャエン【AI研究所】",
-   "pick": "オーナー指定",
-   "ai": "その他",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
-   "title": "【新AIモデル】 Claude Opus 5.6が段階的にテスト中｜Xで話題の作品と判別方法を紹介",
-   "url": "https://www.youtube.com/watch?v=AZ0JR1G2k-M",
-   "date": "2026-11-26",
-   "thumb": "https://i.ytimg.com/vi/AZ0JR1G2k-M/mqdefault.jpg",
-   "author": "AI market",
-   "pick": "Claude推薦",
-   "ai": "Claude",
    "chapters": [],
    "summary": ""
   },
@@ -1719,18 +1803,6 @@
    "summary": ""
   },
   {
-   "kind": "youtube",
-   "title": "Gemini 4 Hydrogen登場 作業が2.5倍速く終わって間違いも減る",
-   "url": "https://www.youtube.com/watch?v=qq82qlz_CEw",
-   "date": "2026-11-21",
-   "thumb": "https://i.ytimg.com/vi/qq82qlz_CEw/mqdefault.jpg",
-   "author": "SHIFT AI ニュース",
-   "pick": "Claude推薦",
-   "ai": "Gemini",
-   "chapters": [],
-   "summary": ""
-  },
-  {
    "kind": "note",
    "title": "【来月使えなくなる機能】ChatGPTの旧音声モード廃止と「GPT-Live Voice」強制移行で、考え事の沈黙や生活音にAIが割り込んで会話が崩壊する件",
    "url": "https://note.com/alix78/n/nfabb970763c9",
@@ -1765,18 +1837,6 @@
    "ai": "Claude",
    "chapters": [],
    "summary": "こんにちは！寺田です。現在は、各社が実践的なAI活用を共有し合う、AI＆デジタル化推進コミュニティ「AI Digital Community (ADC)」の代表理事や、組織のAI活用を支援するプロダクトを提供するAI Portalize(株)の代表取締役を務めており、様々な側面から組織のAI活用をサポートしています！続きをみる"
-  },
-  {
-   "kind": "note",
-   "title": "覚えられない原因は「記憶力」だけじゃない。脳が覚え始める7つの習慣と、今日から使える記憶術",
-   "url": "https://note.com/ak_hikiyose/n/nf6fa0cdbf69d",
-   "date": "2026-11-21",
-   "thumb": "https://assets.st-note.com/production/uploads/images/338912210/rectangle_large_type_2_e35ca63651e124320c9a0ee740ad19e8.jpg?width=800",
-   "author": "けい｜AIと共に（note）",
-   "pick": "Claude推薦",
-   "ai": "その他",
-   "chapters": [],
-   "summary": "昨日読んだ本の内容を、今日になったら説明できない。動画を見て「なるほど」と思ったのに、誰かに話そうとすると言葉が出てこない。資格の勉強では何度も同じページを読んでいるのに、問題を出されると頭が真っ白になる。続きをみる"
   },
   {
    "kind": "youtube",
@@ -2176,18 +2236,6 @@
   },
   {
    "kind": "note",
-   "title": "【Gemini 4 Hydrogen実測記録】アプリ無料枠とAPI従量課金の境界線・制限上限を検証したコスト比較と運用基準",
-   "url": "https://note.com/alix78/n/n449452716f24",
-   "date": "2026-11-15",
-   "thumb": "https://assets.st-note.com/production/uploads/images/335614667/rectangle_large_type_2_b8af241c8c175523207b1a5ec6ff3920.png?width=800",
-   "author": "アリス｜AI検証ログ（note）",
-   "pick": "Claude推薦",
-   "ai": "Gemini",
-   "chapters": [],
-   "summary": "無料記事でお話しした通り、2026年11月13日にGoogleから最新モデルGemini 4 Hydrogenの提供が始まった直後、私は喜び勇んで手元のレポート資料と長文PDFの要約を一気に片付けようとして、作業のど真ん中で強制利用制限のロックを食らいました。画面に冷たく表示された制限通知を前に、作りかけの構成案と未処理の資料が宙ぶらりんになった瞬間の絶望感は、今でも思い出すだけで胃が痛くなります。この「無料開放された最新モデルだから使い放題だろう」という思い込みを放置したまま日常の調べ物や課題作成に突っ込むと、単"
-  },
-  {
-   "kind": "note",
    "title": "【組織のAI活用#300】商談の振り返りは「点」ではなく「ストーリーの流れ」で見る。成果が出ている人の商談ログと自分のログをAIで「概念図」にして見比べる仕組み",
    "url": "https://note.com/green_ai/n/n09d49119fbf3",
    "date": "2026-11-15",
@@ -2271,30 +2319,6 @@
    "summary": "こんにちは、『チームまじん』のやまじんです。続きをみる"
   },
   {
-   "kind": "note",
-   "title": "【一括投稿の地雷】Claude CodeにTikTokとYouTube Shortsの同時投稿を丸投げした結果、両方のアカウントでおすすめ表示が止まった話",
-   "url": "https://note.com/alix78/n/ne28907331e77",
-   "date": "2026-11-14",
-   "thumb": "https://assets.st-note.com/production/uploads/images/335614944/rectangle_large_type_2_d2036ea3513f39a4ba5ce27b24860e9f.png?width=800",
-   "author": "アリス｜AI検証ログ（note）",
-   "pick": "Claude推薦",
-   "ai": "Claude",
-   "chapters": [],
-   "summary": "「Claude Codeに投稿スキルを繋げば、TikTokとYouTube Shortsへ同時に自動投稿できるらしい！」SNSでそんな夢のような時短術を見かけて、自分のスマホやパソコンから動画を一括配信する仕組みを組もうとしていませんか？実は私も先日、1本のショート動画と台本をClaude Codeに渡し、両方のプラットフォームへ自動でサイズ調整と予約投稿をさせるパイプラインを動かしました。ところが、数日後にアナリティクスを開いて血の気が引いたのは、どちらのアカウントも再生数が「0〜一桁」でピタッと止まり、おすすめ"
-  },
-  {
-   "kind": "note",
-   "title": "【組織のAI活用#299】毎日たまる「お客様との対話ログ」を記録して終わりにしない。現場の生の声をAIで自動で整理し、集客やサービス改善につなげる仕組み",
-   "url": "https://note.com/green_ai/n/ne8e08e80e8ad",
-   "date": "2026-11-14",
-   "thumb": "https://assets.st-note.com/production/uploads/images/336703207/rectangle_large_type_2_587d83c8b42a5e82810d8867bef68cbc.png?width=800",
-   "author": "寺田昇平｜組織のAI活用（note）",
-   "pick": "Claude推薦",
-   "ai": "その他",
-   "chapters": [],
-   "summary": "こんにちは！寺田です。現在は、各社が実践的なAI活用を共有し合う、AI＆デジタル化推進コミュニティ「AI Digital Community (ADC)」の代表理事や、組織のAI活用を支援するプロダクトを提供するAI Portalize(株)の代表取締役を務めており、様々な側面から組織のAI活用をサポートしています！続きをみる"
-  },
-  {
    "kind": "youtube",
    "title": "AIスライドが心に残らない理由↑詳しく↑",
    "url": "https://www.youtube.com/watch?v=n62nohJgXzw",
@@ -2317,18 +2341,6 @@
    "ai": "Gemini",
    "chapters": [],
    "summary": ""
-  },
-  {
-   "kind": "note",
-   "title": "SharePoint容量増大との戦い ～増え続けるデータに、情シスはどう向き合ったのか～",
-   "url": "https://note.com/sc_microsoft/n/n64b8e1da0fdb",
-   "date": "2026-11-13",
-   "thumb": "https://assets.st-note.com/production/uploads/images/335393243/rectangle_large_type_2_5c67cf1805e1f43733a37b2a07c089f0.png?width=800",
-   "author": "ソフクリMicrosoft（note）",
-   "pick": "Claude推薦",
-   "ai": "その他",
-   "chapters": [],
-   "summary": "はじめにこんにちは、ソフトクリエイトのサトキチです。続きをみる"
   },
   {
    "kind": "youtube",
@@ -3438,18 +3450,6 @@
    "ai": "Claude",
    "chapters": [],
    "summary": ""
-  },
-  {
-   "kind": "note",
-   "title": "Claude Codeのcompactで何が残る？要約を9回試して分かったこと",
-   "url": "https://note.com/claudecode_lab/n/nb75b560124e9",
-   "date": "2026-10-16",
-   "thumb": "https://assets.st-note.com/production/uploads/images/324565637/rectangle_large_type_2_d8ca291b16c920889cacca0e22127139.jpeg?width=800",
-   "author": "Claude Code Lab（note）",
-   "pick": "オーナー指定",
-   "ai": "Claude",
-   "chapters": [],
-   "summary": "Claude Code の compact（会話の要約）を、架空の税理士事務所の会話で9回試しました。伝えた決定事項・期日・金額は9回とも残りました。一方、Claude が途中で書いた分析の細部は、指示なしの /compact では2回とも正確には残らず、会話で伝えただけのルールは、要約のあとに書類を作らせると崩れることがありました。費用の面では、13.6万トークンの会話なら圧縮で1回あたりの費用は下がるものの、元が取れるのは約20往復先でした。10月14日公開の v2.1.299 で加わった「放置中の自動圧縮」も"
   },
   {
    "kind": "youtube",
