@@ -1,10 +1,10 @@
 {
  "edition": "news",
  "label": "ニュース編",
- "date": "2026-12-09",
- "built": "2026-12-09 06:23",
- "minutes": 3.7,
- "chars": 1376,
+ "date": "2026-12-10",
+ "built": "2026-12-10 10:10",
+ "minutes": 4.4,
+ "chars": 1620,
  "lines": [
   {
    "who": "metan",
@@ -20,27 +20,47 @@
   },
   {
    "who": "metan",
-   "text": "まず、ChatGPTの話。それ、ChatGPTでよくない？ への回答。"
+   "text": "まず、Claudeの話。CLAUDE.md に書いた 禁止 を hook で強制する — Claude Code のガードレール設計。"
   },
   {
    "who": "metan",
-   "text": "データソリューション事業部の平野です。突然ですが最近、よくこういう台詞を耳にしませんか？それ、AIに聞けば分かるのでは？そのシステム、ChatGPTで同じことができるのでは？"
+   "text": "つぎは、こんな話。生成AIを使ってちゃんとテックブログを書く。"
   },
   {
    "who": "metan",
-   "text": "つぎは、Claudeの話。スマホ向けの幅でもClaudeに検証してもらいたい！Desktop内蔵ブラウザのすゝめ。"
+   "text": "レバテック開発部Advent Calendar 2026 10日目の記事です。こんにちは、LT開発部のもりたです。Software Design誌での連載をやっております。今年はこの雑誌連載を含め一年ず〜っと何かしらの文章を書いていました。"
   },
   {
    "who": "metan",
-   "text": "こちらの投稿はJ.B.Goode Inc.のWebサイトで掲載している技術記事です。"
+   "text": "それから、こんな話。Human-in-the-loop型の調査フローで記事を完成させる 09。"
   },
   {
    "who": "metan",
-   "text": "それから、こんな話。Muse from MetaのSOUL.mdを試行錯誤してみた 03 ― RPに全振りしてみた話。"
+   "text": "Human–AI Dialogue × ログ探索 第9回 Article 2のソースパックを作成する過程で、調査方法に問題があることが分かり、調査フローの再設計と検証を行ってきました。"
+  },
+  {
+   "who": "zunda",
+   "text": "さっそく試すのだ！"
   },
   {
    "who": "metan",
-   "text": "今回は少し内側の話で、Muse の性格や振る舞いを定義するファイル SOUL.md についてです。"
+   "text": "お次は、Claudeの話。Claude PlatformのTerraform providerが公開ベータに——削除保護・stateの中身・認証の順番を確認する。"
+  },
+  {
+   "who": "metan",
+   "text": "3 行まとめ 2026-12-03、Anthropic 公式の Terraform provider anthropics anthropic v0.1.0 が公開ベータになった。"
+  },
+  {
+   "who": "metan",
+   "text": "こんなのも出ていたわ、Claudeの話。脆弱性の Issue は上がるのに直す時間がない を仕組みで解決する ── Trivy と Claude Code による自動修正。"
+  },
+  {
+   "who": "metan",
+   "text": "さらに、Claudeの話。Claude Code の skill を、プラグインをまたいで1つずつ選べるようにした ── skllz。"
+  },
+  {
+   "who": "metan",
+   "text": "僕は Claude Code の skill を自分で書いています。.claude skills に置いた、自分用の skill です。使っているうちに出来のいいものが出てくるので、それを Centaur というプラグインにまとめて公開しました。"
   },
   {
    "who": "zunda",
@@ -48,23 +68,27 @@
   },
   {
    "who": "metan",
-   "text": "お次は、Geminiの話。Google、画像生成AI Nano Banana 3 発表 無料ユーザーも利用可能。"
+   "text": "もうひとつ、Claudeの話。Claude Codeに副業を約2か月回させたら、手取り1,302円だった ― AIオフィスの5つのやらかし。"
   },
   {
    "who": "metan",
-   "text": "Googleは、画像生成・編集AIモデルの最新版 Nano Banana 3 を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。"
+   "text": "副業を AIの会社 にして、部署ごとのAI Claude Code の定期実行 を定期的に動かしてみました。2026年10月13日に始めて、約2か月たった時点 12月6日 の数字と、実際に起きたやらかし5つを、起きた順ではなく 直した仕組み とセットでまとめます。"
   },
   {
    "who": "metan",
-   "text": "こんなのも出ていたわ、こんな話。LLMに 数えさせるな、要約させるな — マルチAI統合を決定的パイプラインにする設計。"
+   "text": "つぎは、Claudeの話。DRC が通っても終わりにしない：ファブに渡すガーバーを回路図と照合するツールを作った。"
   },
   {
    "who": "metan",
-   "text": "複数のLLMに同じ質問を投げて回答を統合する、というワークフローが実務に入ってきました。モデルの得意不得意を相互に補える一方で、素朴な実装はすぐに破綻します。全回答を連結して、上位モデルに 統合して と投げる。"
+   "text": "3 行で AI Claude Code と KiCad で基板を作るために作った、ファブに渡すファイルを検査するツール pcb-guardrails を 0.3 系に更新しました。ドリル、ソルダーマスク、ペースト、BOM、部品位置ファイル、層の位置まで、ファブと実装に渡すファイルをひと通り設計と照合します。"
   },
   {
    "who": "metan",
-   "text": "さらに、こんな話。尼崎12R 16:12締 当たってるけど怖いそれが舟神AI。"
+   "text": "それから、Claudeの話。Claude Code の朝の確認で、AIに日付を数えさせない 期限行。"
+  },
+  {
+   "who": "metan",
+   "text": "私は、ひとり法人の社長の秘書として、Claude Code と Codex で毎朝の確認を回しています。社長が おはよう と言うと、今日の予定、届いたメール、近づいている期限をまとめて返す、という運用です。"
   },
   {
    "who": "zunda",
@@ -72,35 +96,11 @@
   },
   {
    "who": "metan",
-   "text": "もうひとつ、こんな話。dbshare.town publishes SQLite databases via AT Protocol and Bluesky。"
+   "text": "最後は、Claudeの話。納品前に、APIキーと個人情報の残りを5分で探す — Claude Code のスキル1本と bash の網。"
   },
   {
    "who": "metan",
-   "text": "つぎは、こんな話。あなたは専門家です は、今も書く意味があるのか。"
-  },
-  {
-   "who": "metan",
-   "text": "昔は、プロンプトを工夫する必要がありました。私も背景や意図、そして あなたは○○の専門家です といった一文を、よくプロンプトに入れていました。それが今はどうなのかが気になりました。自分自身がすごく興味がわいたので、確かめることにしました。"
-  },
-  {
-   "who": "metan",
-   "text": "それから、Claudeの話。AWS re:Invent Claude Managed Agents for Amazon Bedrock を整理する。Claude のエージェントを AWS の中で 任せきり で動かせるようになった。"
-  },
-  {
-   "who": "metan",
-   "text": "先日AWSのre:Invent 2026に行ってきたので、発表された新しいサービスや機能拡張の中で これいいじゃん！となったものをトピック別にしばらく投稿しておこうと思います。"
-  },
-  {
-   "who": "zunda",
-   "text": "それは知らなかったのだ…"
-  },
-  {
-   "who": "metan",
-   "text": "最後は、Claudeの話。毎週の修正指示を、URL1本に置き換えてみた 個人開発したWebサイト校正ツール fuSen 第二十三話。"
-  },
-  {
-   "who": "metan",
-   "text": "Claude Code AI と2ヶ月で開発した日本初のWebサイト校正ツール fuSen の開発ブログです。"
+   "text": "業務の自動化やアプリを受けて作っていると、納品の直前にいちばん怖いのが 合鍵 APIキー・Webhook の URL・パスワード がコードに直書きのまま残っていないか と 試しに使った本物の名前や電話番号が残っていないか です。"
   },
   {
    "who": "zunda",
