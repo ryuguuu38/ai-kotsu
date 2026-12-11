@@ -1,10 +1,10 @@
 {
  "edition": "news",
  "label": "ニュース編",
- "date": "2026-12-10",
- "built": "2026-12-10 10:10",
- "minutes": 4.4,
- "chars": 1620,
+ "date": "2026-12-11",
+ "built": "2026-12-11 11:24",
+ "minutes": 4.5,
+ "chars": 1673,
  "lines": [
   {
    "who": "metan",
@@ -20,47 +20,27 @@
   },
   {
    "who": "metan",
-   "text": "まず、Claudeの話。CLAUDE.md に書いた 禁止 を hook で強制する — Claude Code のガードレール設計。"
+   "text": "まず、Claudeの話。LP のヒーローに 3D のループ動画を置く: Claude Code・Codex に頼んで 4 秒・600 KB 実測。"
   },
   {
    "who": "metan",
-   "text": "つぎは、こんな話。生成AIを使ってちゃんとテックブログを書く。"
+   "text": "サイトの色を入れた Blender のシーンをエージェントに書かせ、120 コマをクラウドの GPU で描き、手元の ffmpeg で H.264 の MP4 と VP9 の WebM にしました。"
   },
   {
    "who": "metan",
-   "text": "レバテック開発部Advent Calendar 2026 10日目の記事です。こんにちは、LT開発部のもりたです。Software Design誌での連載をやっております。今年はこの雑誌連載を含め一年ず〜っと何かしらの文章を書いていました。"
+   "text": "つぎは、こんな話。Zenn力執筆 18 その会議、カンニングできます。。"
   },
   {
    "who": "metan",
-   "text": "それから、こんな話。Human-in-the-loop型の調査フローで記事を完成させる 09。"
+   "text": "会議の途中で、知らない言葉が飛び交い始める。みなさんにも、そんな経験はないでしょうか。周りはうなずきながら話を進めていく。自分だけが置いていかれている気がする。でも、話の流れを止めてまで聞くのは気が引ける。"
   },
   {
    "who": "metan",
-   "text": "Human–AI Dialogue × ログ探索 第9回 Article 2のソースパックを作成する過程で、調査方法に問題があることが分かり、調査フローの再設計と検証を行ってきました。"
-  },
-  {
-   "who": "zunda",
-   "text": "さっそく試すのだ！"
+   "text": "それから、Claudeの話。非エンジニアの事業者のための Claude Code 入門：安全な始め方と事務の自動化。"
   },
   {
    "who": "metan",
-   "text": "お次は、Claudeの話。Claude PlatformのTerraform providerが公開ベータに——削除保護・stateの中身・認証の順番を確認する。"
-  },
-  {
-   "who": "metan",
-   "text": "3 行まとめ 2026-12-03、Anthropic 公式の Terraform provider anthropics anthropic v0.1.0 が公開ベータになった。"
-  },
-  {
-   "who": "metan",
-   "text": "こんなのも出ていたわ、Claudeの話。脆弱性の Issue は上がるのに直す時間がない を仕組みで解決する ── Trivy と Claude Code による自動修正。"
-  },
-  {
-   "who": "metan",
-   "text": "さらに、Claudeの話。Claude Code の skill を、プラグインをまたいで1つずつ選べるようにした ── skllz。"
-  },
-  {
-   "who": "metan",
-   "text": "僕は Claude Code の skill を自分で書いています。.claude skills に置いた、自分用の skill です。使っているうちに出来のいいものが出てくるので、それを Centaur というプラグインにまとめて公開しました。"
+   "text": "社内に技術者がいない小さな会社・個人事業主の方向けに、Claude Code を安全に始める順番 情報の扱い・許可・費用 と、CLAUDE.md の最初の1枚、事務の4つの例、12業種の作業の候補、頼み方の文12本をまとめた本です。"
   },
   {
    "who": "zunda",
@@ -68,27 +48,55 @@
   },
   {
    "who": "metan",
-   "text": "もうひとつ、Claudeの話。Claude Codeに副業を約2か月回させたら、手取り1,302円だった ― AIオフィスの5つのやらかし。"
+   "text": "お次は、こんな話。マージボタンを押し忘れるので、押さなくていい仕組みを作った。"
   },
   {
    "who": "metan",
-   "text": "副業を AIの会社 にして、部署ごとのAI Claude Code の定期実行 を定期的に動かしてみました。2026年10月13日に始めて、約2か月たった時点 12月6日 の数字と、実際に起きたやらかし5つを、起きた順ではなく 直した仕組み とセットでまとめます。"
+   "text": "READYFOR でプロダクトエンジニアのテックリードをしている橋本です。READYFOR では、同じリポジトリのリリースが重ならないよう、リリースの順番を共有の Google カレンダーで決めています。"
   },
   {
    "who": "metan",
-   "text": "つぎは、Claudeの話。DRC が通っても終わりにしない：ファブに渡すガーバーを回路図と照合するツールを作った。"
+   "text": "こんなのも出ていたわ、Claudeの話。Rex の New Session をホームではなく scratch 雑用プロジェクト で開く ─ REX BLOCK で切り替える。"
   },
   {
    "who": "metan",
-   "text": "3 行で AI Claude Code と KiCad で基板を作るために作った、ファブに渡すファイルを検査するツール pcb-guardrails を 0.3 系に更新しました。ドリル、ソルダーマスク、ペースト、BOM、部品位置ファイル、層の位置まで、ファブと実装に渡すファイルをひと通り設計と照合します。"
+   "text": "ターミナルアプリの Rex では、サイドバーの New Session ボタンを押すと、ホームディレクトリでシェルが開きます。しかし、ホームで Claude Code で作業することはありません。"
   },
   {
    "who": "metan",
-   "text": "それから、Claudeの話。Claude Code の朝の確認で、AIに日付を数えさせない 期限行。"
+   "text": "さらに、こんな話。grill-me を時短したい。"
   },
   {
    "who": "metan",
-   "text": "私は、ひとり法人の社長の秘書として、Claude Code と Codex で毎朝の確認を回しています。社長が おはよう と言うと、今日の予定、届いたメール、近づいている期限をまとめて返す、という運用です。"
+   "text": "クラウドエース株式会社 第四開発部の河添です。grill-me というスキルを使ったことはありますでしょうか。個人的な使用感としては、便利ですが質問回答のやりとりをする面倒くささが惜しいと感じていました。"
+  },
+  {
+   "who": "zunda",
+   "text": "それは知らなかったのだ…"
+  },
+  {
+   "who": "metan",
+   "text": "もうひとつ、Claudeの話。Claude Code のセッション名を Claude 自身に付けさせる CLI は Hooks で対応。"
+  },
+  {
+   "who": "metan",
+   "text": "claude --resume の一覧や claude.ai code のサイドバーに並ぶのは、最初のプロンプトから自動で付いた名前です。"
+  },
+  {
+   "who": "metan",
+   "text": "つぎは、こんな話。Coding-Agent-Native Software Engineering：AIの書く速さが人間のレビューを超えたあと。"
+  },
+  {
+   "who": "metan",
+   "text": "こんにちは、エクサベース AI Mobile Team の GUO XINRONG です。私たちのチームでは最近、モバイルアプリの開発を進めており、その過程でコーディングエージェントを大々的に活用しています。"
+  },
+  {
+   "who": "metan",
+   "text": "それから、Claudeの話。口腔外科医がClaude Codeで親知らず抜歯ゲームを作った話 単一HTML・Canvas 2D・Web Audio。"
+  },
+  {
+   "who": "metan",
+   "text": "韓国・ソウルで口腔外科医をしています。毎日のように親知らずを抜いています。診療で使っている感覚をそのままルールにした、ブラウザで遊べる小さなアーケードゲームを作りました。私はプログラマーではないので、コードはほぼすべて Claude Code に書いてもらいました。"
   },
   {
    "who": "zunda",
@@ -96,11 +104,11 @@
   },
   {
    "who": "metan",
-   "text": "最後は、Claudeの話。納品前に、APIキーと個人情報の残りを5分で探す — Claude Code のスキル1本と bash の網。"
+   "text": "最後は、Claudeの話。Claudeにコードではなく、自分をレビューさせてみた。"
   },
   {
    "who": "metan",
-   "text": "業務の自動化やアプリを受けて作っていると、納品の直前にいちばん怖いのが 合鍵 APIキー・Webhook の URL・パスワード がコードに直書きのまま残っていないか と 試しに使った本物の名前や電話番号が残っていないか です。"
+   "text": "レバテック開発部 Advent Calendar 2026 11日目の記事です。Claudeに自分の判断を1か月答え合わせさせることで、行動改善のポイントを見つける仕組みができました。"
   },
   {
    "who": "zunda",
