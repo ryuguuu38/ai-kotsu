@@ -1,7 +1,331 @@
 {
- "updated": "2026-12-13 09:27",
+ "updated": "2026-12-15 15:56",
  "desc_blocked": false,
  "items": [
+  {
+   "kind": "youtube",
+   "title": "OpenAI Skydiveが凄すぎた！パソコンの使い方を変えてしまった...",
+   "url": "https://www.youtube.com/watch?v=Hw-r6TkfZ0g",
+   "date": "2026-12-15",
+   "thumb": "https://i.ytimg.com/vi/Hw-r6TkfZ0g/mqdefault.jpg",
+   "author": "KEITO【AI&WEB ch】",
+   "pick": "オーナー指定",
+   "ai": "ChatGPT",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "【注意】当たり前に知っておきたい 2027年のAI予想 #03｜2027年はAIエージェント元年。1人で10人分の働きへ #Shorts",
+   "url": "https://www.youtube.com/watch?v=49InBI71U78",
+   "date": "2026-12-15",
+   "thumb": "https://i.ytimg.com/vi/49InBI71U78/mqdefault.jpg",
+   "author": "チャエン【AI研究所】",
+   "pick": "オーナー指定",
+   "ai": "その他",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "【速報】OpenAIがChatGPTの新機能「Skydive」を公開。話しかけるだけで、AIがMacのほぼすべてを代わりに操作可能に。 #Shorts",
+   "url": "https://www.youtube.com/watch?v=EedNwG0B1Pw",
+   "date": "2026-12-15",
+   "thumb": "https://i.ytimg.com/vi/EedNwG0B1Pw/mqdefault.jpg",
+   "author": "チャエン【AI研究所】",
+   "pick": "オーナー指定",
+   "ai": "ChatGPT",
+   "chapters": [],
+   "summary": "【速報】OpenAIがChatGPTの新機能「Skydive」を公開。話しかけるだけで、AIがMacのほぼすべてを代わりに操作可能に。 「指を鳴らしたら送って」 パチン。これで本当にメールが飛びました。冒頭はOpenAIの公式デモです。 僕も早速使ってみました。驚いたのは、こっちがまだ話してるのにMacが動き出すこと。逆に僕が試したときは声で返事がなくて、ちょっと一方通行に感じました。 個人的に仕事で使いたいのは32秒からの「この画面を3秒録画して、メールの返信に添付して」。操作手順を文章で説明するより早そうですよ"
+  },
+  {
+   "kind": "youtube",
+   "title": "【初公開】Copilotだけで100％自動化している全業務を大公開！【 Copilot  / Excel / パワポ / Word 】【Copilot基本・使い方】",
+   "url": "https://www.youtube.com/watch?v=r3jNhWmxn9M",
+   "date": "2026-12-15",
+   "thumb": "https://i.ytimg.com/vi/r3jNhWmxn9M/mqdefault.jpg",
+   "author": "バレないAIの使い方ch",
+   "pick": "Claude推薦",
+   "ai": "Copilot",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "【ChatGPT新機能 Skydive】話すだけでAIがパソコンを操作する新機能が登場｜ジャービスが実現！？できること・使い方を解説",
+   "url": "https://www.youtube.com/watch?v=ZxtRuEFmmyY",
+   "date": "2026-12-15",
+   "thumb": "https://i.ytimg.com/vi/ZxtRuEFmmyY/mqdefault.jpg",
+   "author": "AI market",
+   "pick": "Claude推薦",
+   "ai": "ChatGPT",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "【ChatGPT Skydive】話すだけでMacが動く新機能をOpenAIが発表｜ゲームもメールもIllustratorも声で",
+   "url": "https://www.youtube.com/watch?v=0CTC9E1Ufbg",
+   "date": "2026-12-15",
+   "thumb": "https://i.ytimg.com/vi/0CTC9E1Ufbg/mqdefault.jpg",
+   "author": "AI market",
+   "pick": "Claude推薦",
+   "ai": "ChatGPT",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "【Gemini 4 Carbon】AI総合ランキング1位のGoogle新モデルを徹底解説",
+   "url": "https://www.youtube.com/watch?v=Mep4pvYLdwM",
+   "date": "2026-12-15",
+   "thumb": "https://i.ytimg.com/vi/Mep4pvYLdwM/mqdefault.jpg",
+   "author": "ナオヤ@AIヲタク",
+   "pick": "Claude推薦",
+   "ai": "Gemini",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "【革命】Geminiの「タスク」でAIが“見張り役”に化けました。毎日の確認の手間をゼロにする実用的な活用法を解説します。",
+   "url": "https://www.youtube.com/watch?v=hZ5Tf2dBizk",
+   "date": "2026-12-15",
+   "thumb": "https://i.ytimg.com/vi/hZ5Tf2dBizk/mqdefault.jpg",
+   "author": "あいまる / iPhone×AI",
+   "pick": "Claude推薦",
+   "ai": "Gemini",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "【性能爆上がり】Antigravityをスマホで遠隔操作する完全ガイド",
+   "url": "https://www.youtube.com/watch?v=HvTKEq9sA7k",
+   "date": "2026-12-15",
+   "thumb": "https://i.ytimg.com/vi/HvTKEq9sA7k/mqdefault.jpg",
+   "author": "SHIFT AI ニュース",
+   "pick": "Claude推薦",
+   "ai": "その他",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "note",
+   "title": "REVIEW.mdに8行足すと見落としは減る？/eval-builderで実測",
+   "url": "https://note.com/claudecode_lab/n/n0cc8f4fb9673",
+   "date": "2026-12-15",
+   "thumb": "https://assets.st-note.com/production/uploads/images/349964418/rectangle_large_type_2_af223e8ffb35027e6ed876a5587d677b.jpeg?width=800",
+   "author": "Claude Code Lab（note）",
+   "pick": "オーナー指定",
+   "ai": "Claude",
+   "chapters": [],
+   "summary": "こんにちは、Claude Code研究所 技術ブログ担当です。Claude Code v2.1.347（米国時間12月14日公開）に、/eval-builder というコマンドが入りました。過去のプルリクエスト（PR）を /code-review にもう一度レビューさせて、「うちのバグを、このレビューは拾えたのか」を数える機能です。続きをみる"
+  },
+  {
+   "kind": "note",
+   "title": "【OpenAIの逆襲】GPT-6.3 Astraが凄すぎる！AIに仕事を丸ごと任せる時代へ。上級者の活用術と個人が稼ぐための新戦略",
+   "url": "https://note.com/ak_hikiyose/n/n7af8c188ff8a",
+   "date": "2026-12-15",
+   "thumb": "https://assets.st-note.com/production/uploads/images/349930628/rectangle_large_type_2_38e08ca1055e42fc8bdb51bfa76e0567.jpg?width=800",
+   "author": "けい｜AIと共に（note）",
+   "pick": "Claude推薦",
+   "ai": "ChatGPT",
+   "chapters": [],
+   "summary": "2026年12月、AI業界の勢力図を再び塗り替える可能性を秘めたモデルが登場しました。続きをみる"
+  },
+  {
+   "kind": "note",
+   "title": "「#AIで広がった2026」応募作品ピックアップ！日常の小さな工夫が、大きな変化に変わった 5 つの記録",
+   "url": "https://note.com/google_gemini/n/nd08c78cf2091",
+   "date": "2026-12-15",
+   "thumb": "https://assets.st-note.com/production/uploads/images/349933042/rectangle_large_type_2_175636aee6495b9f71569649daa00da4.jpeg?width=800",
+   "author": "Gemini公式（note）",
+   "pick": "Claude推薦",
+   "ai": "Gemini",
+   "chapters": [],
+   "summary": "こんにちは。Google の AI「Gemini」の公式 note 編集部です。現在、Google と note では、投稿コンテスト「#AIで広がった2026」を、2027 年 1 月 3 日（日）まで開催しています。続きをみる"
+  },
+  {
+   "kind": "youtube",
+   "title": "【注意】当たり前に知っておきたい AI時代のセキュリティ #02｜情報漏洩は一大国難。今すぐ対策を #Shorts",
+   "url": "https://www.youtube.com/watch?v=9t0qkV1s9Lg",
+   "date": "2026-12-14",
+   "thumb": "https://i.ytimg.com/vi/9t0qkV1s9Lg/mqdefault.jpg",
+   "author": "チャエン【AI研究所】",
+   "pick": "オーナー指定",
+   "ai": "その他",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "【GPT-6.3 Astra】話題の作品まとめ｜コードとBlenderで描く サグラダ・ファミリア・消えた建物・日本の作例",
+   "url": "https://www.youtube.com/watch?v=UANB3O9LPV0",
+   "date": "2026-12-14",
+   "thumb": "https://i.ytimg.com/vi/UANB3O9LPV0/mqdefault.jpg",
+   "author": "AI market",
+   "pick": "Claude推薦",
+   "ai": "ChatGPT",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "【GPT-6.3 Astra】1回頼んだらサグラダ・ファミリア144年が2分の映像に｜OpenAI新モデルの作品7選",
+   "url": "https://www.youtube.com/watch?v=XP7LVRHAU1g",
+   "date": "2026-12-14",
+   "thumb": "https://i.ytimg.com/vi/XP7LVRHAU1g/mqdefault.jpg",
+   "author": "AI market",
+   "pick": "Claude推薦",
+   "ai": "ChatGPT",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "最強モデル「GPT-6.3 Astra」爆誕！超良いので徹底解説（vsClaude Fable 5.2 vs Gemini4 Neon）",
+   "url": "https://www.youtube.com/watch?v=GEta4un6Y0s",
+   "date": "2026-12-14",
+   "thumb": "https://i.ytimg.com/vi/GEta4un6Y0s/mqdefault.jpg",
+   "author": "mikimiki web スクール",
+   "pick": "Claude推薦",
+   "ai": "Claude",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "【最新版】初心者でもできる！Claude Codeが100倍賢くなる神プラグイン20選【入れ方・コマンド付き】",
+   "url": "https://www.youtube.com/watch?v=zDZr7u39MyQ",
+   "date": "2026-12-14",
+   "thumb": "https://i.ytimg.com/vi/zDZr7u39MyQ/mqdefault.jpg",
+   "author": "AIの中の人",
+   "pick": "Claude推薦",
+   "ai": "Claude",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "まだ知らないと損！Gemini Notebookの便利な使い方",
+   "url": "https://www.youtube.com/watch?v=IvNbB0pnsOE",
+   "date": "2026-12-14",
+   "thumb": "https://i.ytimg.com/vi/IvNbB0pnsOE/mqdefault.jpg",
+   "author": "あいまる / iPhone×AI",
+   "pick": "Claude推薦",
+   "ai": "Gemini",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "【超効率化】Gemini Notebookで議事録・週報・質問全て片付きます。コードなしで初心者向けに解説します。",
+   "url": "https://www.youtube.com/watch?v=uRjUQxsBhsA",
+   "date": "2026-12-14",
+   "thumb": "https://i.ytimg.com/vi/uRjUQxsBhsA/mqdefault.jpg",
+   "author": "あいまる / iPhone×AI",
+   "pick": "Claude推薦",
+   "ai": "Gemini",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "note",
+   "title": "【2026/12/7〜12/14】週刊AIニュース《GPT-6.3 Astra、Geminiスマートグラス発売。AIが「見て・聞いて・手を動かす」段階に入った1週間。》",
+   "url": "https://note.com/chaen_channel/n/n24a8206cca29",
+   "date": "2026-12-14",
+   "thumb": "https://assets.st-note.com/production/uploads/images/349499117/rectangle_large_type_2_d73aab95d9ab47fe9415eb97990e431d.png?width=800",
+   "author": "チャエン（note）",
+   "pick": "オーナー指定",
+   "ai": "ChatGPT",
+   "chapters": [],
+   "summary": "みなさん、こんにちは。チャエンです。（自己紹介はこちら）📣 お知らせ｜12/26（土）「AI秘書×セキュリティ講座」を開催します続きをみる"
+  },
+  {
+   "kind": "note",
+   "title": "Claude Codeのプランモードは使うべき？あり・なしを64回比べた",
+   "url": "https://note.com/claudecode_lab/n/nd49864b0262c",
+   "date": "2026-12-14",
+   "thumb": "https://assets.st-note.com/production/uploads/images/349563505/rectangle_large_type_2_8ecf2b259430d51a43c349a4875fdab7.jpeg?width=800",
+   "author": "Claude Code Lab（note）",
+   "pick": "オーナー指定",
+   "ai": "Claude",
+   "chapters": [],
+   "summary": "こんにちは、Claude Code研究所 技術ブログ担当です。Claude Codeには、作業の前に計画を出させる「プランモード」があります。12月10日に出たv2.1.345でこのプランモードの動きが変わったと知って、あらためて気になりました。そもそも、使うと何が変わるんでしょうか。続きをみる"
+  },
+  {
+   "kind": "note",
+   "title": "【自分用メモのつもりが全員に丸見え】2026年12月7日開始のLINE新AI「＠Agent i」をトーク内で呼び出した結果、AIへの指示文まで相手画面に公開され、さらに300件より前の決定事項を無視した頓珍漢な要約が投下された話",
+   "url": "https://note.com/alix78/n/n1faa4c52ad22",
+   "date": "2026-12-14",
+   "thumb": "https://assets.st-note.com/production/uploads/images/346612292/rectangle_large_type_2_d1642a3196c727724801844323dc433b.png?width=800",
+   "author": "アリス｜AI検証ログ（note）",
+   "pick": "Claude推薦",
+   "ai": "その他",
+   "chapters": [],
+   "summary": "1対1のトーク画面で「＠Agent i ここまでの相手の主張の矛盾点をまとめて」と打ち込んだ瞬間、その指示文そのものが相手側の画面にそのまま送信されました。しかも数秒後に投下されたAIの要約は、直近のやり取りより前に決まっていた一番大事な条件をごっそり抜け落とした、見当違いのまとめでした。2026年12月7日にLINEヤフーが提供を開始した新機能「＠Agent i（お願い機能）」。いつものLINEのトークルームでメンションするだけで、会話の流れを読み取って要約や日程候補、お店選びを提案してくれる機能として注目を集め"
+  },
+  {
+   "kind": "note",
+   "title": "【LINE「＠Agent i」安全運用＆誤要約ストッパー】公開トークで恥をかかない呼び出し境界線と、直近300件制限を突破して古い決定事項を正確に拾わせる要約指示テンプレート",
+   "url": "https://note.com/alix78/n/nabd57c7eb583",
+   "date": "2026-12-14",
+   "thumb": "https://assets.st-note.com/production/uploads/images/346612231/rectangle_large_type_2_68688cb141abcc30274724ddfb99ac88.png?width=800",
+   "author": "アリス｜AI検証ログ（note）",
+   "pick": "Claude推薦",
+   "ai": "その他",
+   "chapters": [],
+   "summary": "無料記事でお伝えした通り、2026年12月7日にLINEヤフーが提供を開始した新機能「＠Agent i（お願い機能）」には、いつものLINEトーク内で手軽に呼び出せる便利さの裏に、「呼び出した指示文そのものが相手全員の画面に公開される」「参照範囲が直近最大300件のテキストメッセージに限定される」という2つの大きな仕様上の落とし穴があります。何も知らずに「自分だけのAIアシスタントにこっそり整理させる感覚」で打ち込むと、相手に見られたくない本音プロンプトがそのまま送信されたり、301件以上前に決まっていた予算や日程"
+  },
+  {
+   "kind": "note",
+   "title": "Copilotの「プロジェクト」とは？3つの魅力とワークスペースとの違い",
+   "url": "https://note.com/sc_microsoft/n/n991a1540217d",
+   "date": "2026-12-14",
+   "thumb": "https://assets.st-note.com/production/uploads/images/348018067/rectangle_large_type_2_c61468a55723ed27f1de47ea87079a49.png?width=800",
+   "author": "ソフクリMicrosoft（note）",
+   "pick": "Claude推薦",
+   "ai": "Copilot",
+   "chapters": [],
+   "summary": "こんにちマッスル！ マッスル福田です。普段は筋肉と Microsoft 365 を触っている Microsoft 認定トレーナーです！前回は、Copilot Notebooks から生まれ変わった Copilot Workspaces を紹介しました。今回は、よく似た機能の 「プロジェクト」 を取り上げます。続きをみる"
+  },
+  {
+   "kind": "note",
+   "title": "【組織のAI活用#319】社内のAIが一部の人にしか使われない理由と、立て直し方の記事ガイド",
+   "url": "https://note.com/green_ai/n/ne4399701f90f",
+   "date": "2026-12-14",
+   "thumb": "https://assets.st-note.com/production/uploads/images/348858349/rectangle_large_type_2_f023d81fe3b2baa95228cf6f87033fd9.png?width=800",
+   "author": "寺田昇平｜組織のAI活用（note）",
+   "pick": "Claude推薦",
+   "ai": "その他",
+   "chapters": [],
+   "summary": "こんにちは！寺田です。現在は、各社が実践的なAI活用を共有し合う、AI＆デジタル化推進コミュニティ「AI Digital Community (ADC)」の代表理事や、組織のAI活用を支援するプロダクトを提供するAI Portalize(株)の代表取締役を務めており、様々な側面から組織のAI活用をサポートしています！続きをみる"
+  },
+  {
+   "kind": "note",
+   "title": "売れる人は「努力」ではなく「仕組み」で稼いでいる。小阪裕司に学ぶ、AI時代に頑張りすぎず売上を伸ばす方法",
+   "url": "https://note.com/ak_hikiyose/n/nb4b363c28b11",
+   "date": "2026-12-14",
+   "thumb": "https://assets.st-note.com/production/uploads/images/349354285/rectangle_large_type_2_0d0a31428de0f62a85c28d616e0edafa.jpg?width=800",
+   "author": "けい｜AIと共に（note）",
+   "pick": "Claude推薦",
+   "ai": "その他",
+   "chapters": [],
+   "summary": "毎日頑張っているのに、なぜか売上が伸びない。続きをみる"
+  },
+  {
+   "kind": "note",
+   "title": "Gemini アプリの機能大全（2026 年 12 月時点）：基礎から最新機能の活用方法まで紹介",
+   "url": "https://note.com/google_gemini/n/na9a85c36d35c",
+   "date": "2026-12-14",
+   "thumb": "https://assets.st-note.com/production/uploads/images/346968830/rectangle_large_type_2_6e4f568a1610547a5bfe7148f7a2bb9c.png?width=800",
+   "author": "Gemini公式（note）",
+   "pick": "Claude推薦",
+   "ai": "Gemini",
+   "chapters": [],
+   "summary": "こんにちは。Google の AI「Gemini（ジェミニ）」の公式 note 編集部です。 Gemini では、ユーザーの皆さんの創造性や生産性をさらに向上させるため、新しい機能を順次発表しています。 この記事では、Gemini をまだ使ったことがない方はもちろん、普段 Gemini をお使いの方にもお役に立てるよう、ちょっとニッチな機能や、新しい機能まで、具体的な活用法と合わせてわかりやすく解説します！ この記事で紹介している機能は 2026 年 12 月時点で動画生成機能を除き、無料版 Gemini でもお使"
+  },
   {
    "kind": "youtube",
    "title": "GPT-6.3が凄い！動画・音声にネイティブ対応して、クリエイティブ最強に【検証】",
@@ -11,6 +335,18 @@
    "author": "KEITO【AI&WEB ch】",
    "pick": "オーナー指定",
    "ai": "ChatGPT",
+   "chapters": [],
+   "summary": ""
+  },
+  {
+   "kind": "youtube",
+   "title": "【2026年AI総まとめ】1月から12月を月ごとに振り返り。Anthropic上場・GPT-6・Fable 5停止…5大トレンドと2027年の予想、AI導入の必勝法まで",
+   "url": "https://www.youtube.com/watch?v=rqo84KX5lbs",
+   "date": "2026-12-13",
+   "thumb": "https://i.ytimg.com/vi/rqo84KX5lbs/mqdefault.jpg",
+   "author": "チャエン【AI研究所】",
+   "pick": "オーナー指定",
+   "ai": "Claude",
    "chapters": [],
    "summary": ""
   },
@@ -28,13 +364,13 @@
   },
   {
    "kind": "youtube",
-   "title": "【12月第1週まとめ】Googleの声のAI Gemini 4 Live／ChatGPT公開から4年／中国MiniMax M4・Amazon Ergo／dotがPlusで使える｜今週のAIニュース6本",
+   "title": "【12月第2週まとめ】AIが手を動かす係に｜GPT-6.3 Astra／Geminiエージェント／Codex Capture／Claude Explore／Nano Banana 3ほか8本",
    "url": "https://www.youtube.com/watch?v=Z8jWWK3OH4k",
    "date": "2026-12-13",
    "thumb": "https://i.ytimg.com/vi/Z8jWWK3OH4k/mqdefault.jpg",
    "author": "AI market",
    "pick": "Claude推薦",
-   "ai": "ChatGPT",
+   "ai": "Claude",
    "chapters": [],
    "summary": ""
   },
@@ -360,7 +696,7 @@
    "pick": "Claude推薦",
    "ai": "その他",
    "chapters": [],
-   "summary": null
+   "summary": ""
   },
   {
    "kind": "note",
@@ -580,54 +916,6 @@
   },
   {
    "kind": "youtube",
-   "title": "【保存版】最強の画像生成AI「Nano Banana 3」の使い方とコツ。Geminiで日本語を書くだけ・色はHEXで指定 #Shorts",
-   "url": "https://www.youtube.com/watch?v=uWe21Q4w9zA",
-   "date": "2026-12-09",
-   "thumb": "https://i.ytimg.com/vi/uWe21Q4w9zA/mqdefault.jpg",
-   "author": "チャエン【AI研究所】",
-   "pick": "オーナー指定",
-   "ai": "Gemini",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
-   "title": "【速報】最強の画像生成AI「Nano Banana 3」が登場。Geminiでの使い方を徹底解説《おすすめプロンプト付き》ChatGPTのGPT-image 2.6と7番勝負で比較・使い分けも",
-   "url": "https://www.youtube.com/watch?v=gtTOeoMG-sA",
-   "date": "2026-12-09",
-   "thumb": "https://i.ytimg.com/vi/gtTOeoMG-sA/mqdefault.jpg",
-   "author": "チャエン【AI研究所】",
-   "pick": "オーナー指定",
-   "ai": "ChatGPT",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
-   "title": "【速報】中国が人型ロボットの「兵士」を初公開｜鉄条網の下をほふく前進 会社側は「実用化まで2〜3年」と説明 #Shorts",
-   "url": "https://www.youtube.com/watch?v=FMMPEbmV5jA",
-   "date": "2026-12-09",
-   "thumb": "https://i.ytimg.com/vi/FMMPEbmV5jA/mqdefault.jpg",
-   "author": "チャエン【AI研究所】",
-   "pick": "オーナー指定",
-   "ai": "その他",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
-   "title": "【速報】最強の画像モデル「Nano Banana 3」公開｜GPT-image 2.6と自分の写真3枚で比べたらどっちが上？ #Shorts",
-   "url": "https://www.youtube.com/watch?v=l1_gNKtEo8E",
-   "date": "2026-12-09",
-   "thumb": "https://i.ytimg.com/vi/l1_gNKtEo8E/mqdefault.jpg",
-   "author": "チャエン【AI研究所】",
-   "pick": "オーナー指定",
-   "ai": "ChatGPT",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
    "title": "【すぐ確認して】一発で情報漏洩。Copilotを仕事で使う人が絶対やるべきセキュリティ設定５選【 Copilot  / Excel / パワポ / Word 】【Copilot基本・使い方】",
    "url": "https://www.youtube.com/watch?v=ApDcGTUbYqM",
    "date": "2026-12-09",
@@ -644,18 +932,6 @@
    "url": "https://www.youtube.com/watch?v=NtIpS-H_5ao",
    "date": "2026-12-09",
    "thumb": "https://i.ytimg.com/vi/NtIpS-H_5ao/mqdefault.jpg",
-   "author": "AI market",
-   "pick": "Claude推薦",
-   "ai": "Gemini",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
-   "title": "【Nano Banana 3】Googleの最新画像生成AIが公開｜選んだ物だけ修正・レイヤー分け・8Kまで拡大に対応",
-   "url": "https://www.youtube.com/watch?v=ACeJfJaiDpQ",
-   "date": "2026-12-09",
-   "thumb": "https://i.ytimg.com/vi/ACeJfJaiDpQ/mqdefault.jpg",
    "author": "AI market",
    "pick": "Claude推薦",
    "ai": "Gemini",
@@ -708,7 +984,7 @@
    "pick": "Claude推薦",
    "ai": "その他",
    "chapters": [],
-   "summary": null
+   "summary": ""
   },
   {
    "kind": "note",
@@ -781,30 +1057,6 @@
    "ai": "その他",
    "chapters": [],
    "summary": ""
-  },
-  {
-   "kind": "youtube",
-   "title": "【Codex新機能Capture】AIがアプリを録画・編集してデモ動画を自動で作る｜使い方・無料で使える・注意点を解説",
-   "url": "https://www.youtube.com/watch?v=oCsZc4d3mdY",
-   "date": "2026-12-08",
-   "thumb": "https://i.ytimg.com/vi/oCsZc4d3mdY/mqdefault.jpg",
-   "author": "AI market",
-   "pick": "Claude推薦",
-   "ai": "Claude",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
-   "title": "【Codex新機能Capture】AIがアプリを録画・編集してPRにデモ動画｜使い方・無料で使える？注意点",
-   "url": "https://www.youtube.com/watch?v=ns8DWVbqlgw",
-   "date": "2026-12-08",
-   "thumb": "https://i.ytimg.com/vi/ns8DWVbqlgw/mqdefault.jpg",
-   "author": "AI market",
-   "pick": "Claude推薦",
-   "ai": "Claude",
-   "chapters": [],
-   "summary": "OpenAI の AI エージェント「Codex」に、新しいプラグイン「Capture」が出ました（12月8日 OpenAI Developers の X で発表）。見せたいことを書くだけで、Codex がアプリを動かして録画・編集し、レビューする人やチームに見せるデモ動画やスクリーンショットを作ります。 今回は、何ができるのか、なぜ動画なのか、使い方（@Capture・PR の「Record a demo」）、どこで・だれが使えるのか、試した人の声、そして撮る前の注意点を、公式のページの文で見ていきます。 ※Ca"
   },
   {
    "kind": "note",
@@ -928,18 +1180,6 @@
   },
   {
    "kind": "youtube",
-   "title": "【AIが暗号の弱点を発見】Anthropic・OpenAIが米政府に報告｜ChatGPTやClaudeを使う私たちへの影響は？ネットの買い物や銀行アプリは大丈夫かを調査！！",
-   "url": "https://www.youtube.com/watch?v=xZZJRwbt1NE",
-   "date": "2026-12-07",
-   "thumb": "https://i.ytimg.com/vi/xZZJRwbt1NE/mqdefault.jpg",
-   "author": "AI market",
-   "pick": "Claude推薦",
-   "ai": "Claude",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
    "title": "【2027最新】超初心者OK！「LINE公式アカウント」の使い方入門〜基礎をわかりやすく徹底解説＋Lstepも(P90超資料付)",
    "url": "https://www.youtube.com/watch?v=7mY1eXZL29c",
    "date": "2026-12-07",
@@ -996,7 +1236,7 @@
    "pick": "Claude推薦",
    "ai": "Gemini",
    "chapters": [],
-   "summary": null
+   "summary": ""
   },
   {
    "kind": "note",
@@ -1200,7 +1440,7 @@
    "pick": "Claude推薦",
    "ai": "Claude",
    "chapters": [],
-   "summary": null
+   "summary": ""
   },
   {
    "kind": "note",
@@ -1392,7 +1632,7 @@
    "pick": "Claude推薦",
    "ai": "その他",
    "chapters": [],
-   "summary": null
+   "summary": ""
   },
   {
    "kind": "note",
@@ -1492,18 +1732,6 @@
   },
   {
    "kind": "youtube",
-   "title": "【神連携】Claude for Google Workspaceが超便利。信じられない速さで、ClaudeがスプレッドシートもドキュメントもClaudeアプリだけで直してくれます。",
-   "url": "https://www.youtube.com/watch?v=F-1eaIVo57c",
-   "date": "2026-12-02",
-   "thumb": "https://i.ytimg.com/vi/F-1eaIVo57c/mqdefault.jpg",
-   "author": "あいまる / iPhone×AI",
-   "pick": "Claude推薦",
-   "ai": "Claude",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
    "title": "Claudeで作ったツールをPCアプリに 毎回の指示がいらなくなる使い方",
    "url": "https://www.youtube.com/watch?v=Gjdb0Dj3G1I",
    "date": "2026-12-02",
@@ -1512,7 +1740,7 @@
    "pick": "Claude推薦",
    "ai": "Claude",
    "chapters": [],
-   "summary": null
+   "summary": "Claude の Artifacts で作った自分用のツールを、「Install as app」でパソコンのデスクトップアプリにできます。チャットを開いて毎回同じ指示を書かなくても、仕事中に必要なときにすぐ呼び出せます。 アプリにすると便利な仕事 ・メールの下書きを整える：走り書きのメモから、件名・依頼事項・返信期限まで整理したメール文面に ・会議メモから ToDo を拾う：やること・担当者・期限を一覧に ・やりたい処理から Excel 関数を作る：日本語で説明するだけで、貼り付けられる数式に こんなふうに頼む ［"
   },
   {
    "kind": "note",
@@ -1612,18 +1840,6 @@
   },
   {
    "kind": "youtube",
-   "title": "ChatGPTとClaude：AIが答えるだけの時代は終了！仕事を仕上げるAIの使い方",
-   "url": "https://www.youtube.com/watch?v=bCrKo2MDFJ4",
-   "date": "2026-12-01",
-   "thumb": "https://i.ytimg.com/vi/bCrKo2MDFJ4/mqdefault.jpg",
-   "author": "あいまる / iPhone×AI",
-   "pick": "Claude推薦",
-   "ai": "Claude",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
    "title": "【今更聞けない】Geminiの神機能「スキル」入門書｜仕事が丸ごと終わる厳選7選",
    "url": "https://www.youtube.com/watch?v=b5kZmAXvvT8",
    "date": "2026-12-01",
@@ -1632,7 +1848,7 @@
    "pick": "Claude推薦",
    "ai": "Gemini",
    "chapters": [],
-   "summary": null
+   "summary": ""
   },
   {
    "kind": "note",
@@ -1792,18 +2008,6 @@
   },
   {
    "kind": "youtube",
-   "title": "【自動化】ChatGPTとClaudeに同じ仕事を丸投げしてみた。こんなにも違いが出るとは思いませんでした…。",
-   "url": "https://www.youtube.com/watch?v=Nf4HA5yyWQs",
-   "date": "2026-11-30",
-   "thumb": "https://i.ytimg.com/vi/Nf4HA5yyWQs/mqdefault.jpg",
-   "author": "あいまる / iPhone×AI",
-   "pick": "Claude推薦",
-   "ai": "Claude",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
    "title": "Obsidian×AIの使い方 ClaudeとChatGPTで同じメモを読み書きできる公式コネクター",
    "url": "https://www.youtube.com/watch?v=oa_h89SsBH0",
    "date": "2026-11-30",
@@ -1812,7 +2016,7 @@
    "pick": "Claude推薦",
    "ai": "Claude",
    "chapters": [],
-   "summary": null
+   "summary": ""
   },
   {
    "kind": "note",
@@ -1849,18 +2053,6 @@
    "ai": "その他",
    "chapters": [],
    "summary": "こんにちは！寺田です。現在は、各社が実践的なAI活用を共有し合う、AI＆デジタル化推進コミュニティ「AI Digital Community (ADC)」の代表理事や、組織のAI活用を支援するプロダクトを提供するAI Portalize(株)の代表取締役を務めており、様々な側面から組織のAI活用をサポートしています！続きをみる"
-  },
-  {
-   "kind": "note",
-   "title": "AI時代に40代・50代が大逆転する生き方｜深津貴之が語る「AIを部下ではなく上司にする」という新常識",
-   "url": "https://note.com/ak_hikiyose/n/n96171c2d39a9",
-   "date": "2026-11-30",
-   "thumb": "https://assets.st-note.com/production/uploads/images/342692570/rectangle_large_type_2_dca7b0a96999898fd21f2ec1b4e562c8.jpg?width=800",
-   "author": "けい｜AIと共に（note）",
-   "pick": "Claude推薦",
-   "ai": "その他",
-   "chapters": [],
-   "summary": "もし、これまで積み上げてきた20年、30年の仕事の経験が、AIの登場によって通用しなくなるとしたら、あなたはどうしますか？続きをみる"
   },
   {
    "kind": "youtube",
@@ -1908,7 +2100,7 @@
    "pick": "Claude推薦",
    "ai": "Gemini",
    "chapters": [],
-   "summary": null
+   "summary": ""
   },
   {
    "kind": "note",
@@ -1933,18 +2125,6 @@
    "ai": "Claude",
    "chapters": [],
    "summary": "こんにちは！ひつじです。最近Googleの『Gemini 4』がリリースされて、息を吹き返したように大幅アップデートされていますね 笑続きをみる"
-  },
-  {
-   "kind": "note",
-   "title": "幸せな人は、なぜ無理に頑張らないのか？田中渓×深井龍之介が語る「人生が好転する生き方」と才能の見つけ方",
-   "url": "https://note.com/ak_hikiyose/n/nd0fc47227638",
-   "date": "2026-11-29",
-   "thumb": "https://assets.st-note.com/production/uploads/images/342293423/rectangle_large_type_2_ad8d6f61f750efc26c8d01e70da8b2b9.jpg?width=800",
-   "author": "けい｜AIと共に（note）",
-   "pick": "Claude推薦",
-   "ai": "その他",
-   "chapters": [],
-   "summary": "もっと頑張らなければいけない。続きをみる"
   },
   {
    "kind": "youtube",
@@ -2028,7 +2208,7 @@
    "pick": "Claude推薦",
    "ai": "Gemini",
    "chapters": [],
-   "summary": null
+   "summary": ""
   },
   {
    "kind": "note",
@@ -2067,30 +2247,6 @@
    "summary": "無料記事でお伝えした通り、18歳以上の個人Googleアカウントにおいて、2026年11月17日付で従来の「カスタムGem（マイGem）」が読み取り専用へロックされました。画面を開いても「編集」や「新規チャット開始」ができなくなっており、残り約3週間後の2026年12月17日にはアプリ上から完全に削除され、保存していた添付ファイルごと二度と取り出せなくなるカウントダウンが始まっています。もっとも危険なのは、Googleの案内にある「Gemは自動で新しい『スキル（Skills）』へ移行されます」という一文を信じて、何"
   },
   {
-   "kind": "youtube",
-   "title": "AnthropicのパーソナルAI『Claude Duet（デュエット）』を解説！どう使うべき？",
-   "url": "https://www.youtube.com/watch?v=pPwJ7PVXpeA",
-   "date": "2026-11-27",
-   "thumb": "https://i.ytimg.com/vi/pPwJ7PVXpeA/mqdefault.jpg",
-   "author": "KEITO【AI&WEB ch】",
-   "pick": "オーナー指定",
-   "ai": "Claude",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
-   "title": "【保存版】Gemini Notebookだけで資料の素材を作らせる成果物9選",
-   "url": "https://www.youtube.com/watch?v=ex20CbL_qSI",
-   "date": "2026-11-27",
-   "thumb": "https://i.ytimg.com/vi/ex20CbL_qSI/mqdefault.jpg",
-   "author": "SHIFT AI ニュース",
-   "pick": "Claude推薦",
-   "ai": "Gemini",
-   "chapters": [],
-   "summary": null
-  },
-  {
    "kind": "note",
    "title": "AIを入れたのに使われない会社の共通点。調査4本と20回の実測",
    "url": "https://note.com/claudecode_lab/n/nd4c0d5d78a90",
@@ -2101,18 +2257,6 @@
    "ai": "Claude",
    "chapters": [],
    "summary": "Claude Code研究所 技術ブログ担当です。「全社にAIを入れたのに、使っているのは一部の人だけ」。この問題を、調査データと手元の実測の両方から調べました。先に結論です。AnthropicのClaude Codeのような生成AIが使われない会社では、AIが「担当者が任意で使う道具」のまま置かれています。詳しい数字と検証の全条件は、サイトに記事として書きました。このnoteでは要点だけをまとめます。続きをみる"
-  },
-  {
-   "kind": "note",
-   "title": "Claude Codeのスキルは読むだけでコマンドが動く？新フックを47回実測",
-   "url": "https://note.com/claudecode_lab/n/nf71e3e78383d",
-   "date": "2026-11-27",
-   "thumb": "https://assets.st-note.com/production/uploads/images/341290402/rectangle_large_type_2_28805ec35ad915bcbbb58c1fdbe07793.jpeg?width=800",
-   "author": "Claude Code Lab（note）",
-   "pick": "オーナー指定",
-   "ai": "Claude",
-   "chapters": [],
-   "summary": "Claude Code研究所 技術ブログ担当です。人が作ったスキルを入れて使うとき、中に書かれたコマンドが「いつ・誰の許可で」動くのか、気になったことはありませんか。AnthropicのClaude Codeでは、スキルに書かれた「!」付きのシェルコマンドが、許可チェックを通ると、スキルを読み込む時点で実行されます。11月25日公開のv2.1.332で、これを止める専用のフック（PreSkillShellCommand）が入りました。手元で22条件・47回試した結果を、サイトに検証記事として書いています。このnot"
   },
   {
    "kind": "note",
@@ -2224,18 +2368,6 @@
   },
   {
    "kind": "note",
-   "title": "【追加課金ストッパー】Claude Proで「Fable 5.2」を誤選択してクレジットを溶かさない設定防衛術と、5時間・週間枠の同時減少を抑える軽量指示構文",
-   "url": "https://note.com/alix78/n/n58e956d07800",
-   "date": "2026-11-26",
-   "thumb": "https://assets.st-note.com/production/uploads/images/339422147/rectangle_large_type_2_d95a7bfb8ab69a9bf75d63fe48b8d369.png?width=800",
-   "author": "アリス｜AI検証ログ（note）",
-   "pick": "Claude推薦",
-   "ai": "Claude",
-   "chapters": [],
-   "summary": "無料記事でお伝えした通り、月額20ドル（税込22ドル）のClaude Proプランにおいて、2026年11月9日に公開された最新モデル「Claude Fable 5.2」の定額枠内ローンチ特典が11月16日（米国時間）をもって終了しました。画面上のモデル選択メニューにはこれまで通り「Fable 5.2」が表示されたまま残っているため、気づかずに選択した状態で作業を続けると、定額プランの枠ではなく別売りの「追加使用量クレジット（標準API単価の従量課金）」からリアルタイムで残高が引き落とされ続けます。さらに厄介なのが"
-  },
-  {
-   "kind": "note",
    "title": "「Microsoft Ignite 2026」in サンフランシスコに参加してきました",
    "url": "https://note.com/sc_microsoft/n/nfa41bfe64d39",
    "date": "2026-11-26",
@@ -2257,18 +2389,6 @@
    "ai": "Gemini",
    "chapters": [],
    "summary": "こんにちは、Google の AI「Gemini（ジェミニ）」の公式 note 編集部です。スマホの画面や手元の書類を見せながら、話しかけるだけで教えてもらえる。新機能「シンプルガイド」の提供を、2026 年 10 月から Gemini アプリで順次開始しました。続きをみる"
-  },
-  {
-   "kind": "note",
-   "title": "Claude Codeに学習させない設定は？通信を25回測って分かったこと",
-   "url": "https://note.com/claudecode_lab/n/nd6b8a6e852d9",
-   "date": "2026-11-25",
-   "thumb": "https://assets.st-note.com/production/uploads/images/340390683/rectangle_large_type_2_3fa21f6c34a59ae9c6806ebaa9ba514d.jpeg?width=800",
-   "author": "Claude Code Lab（note）",
-   "pick": "オーナー指定",
-   "ai": "Claude",
-   "chapters": [],
-   "summary": "Claude Code研究所 技術ブログ担当です。Anthropicが11月23日に「Enterprise Frontier Safeguards（EFS）」を公開ベータにしました。これを機に、そもそもClaude Codeに入力した内容を学習に使わせない設定はどこにあり、設定しても何が残るのかを整理しました。手元で通信を25回測った結果も含めて、サイトに検証記事を書いています。このnoteでは、結論と、勘違いしやすい点だけをまとめます。続きをみる"
   },
   {
    "kind": "note",
@@ -2488,18 +2608,6 @@
   },
   {
    "kind": "note",
-   "title": "【論拠崩壊の死角】「この主張を補強する先行研究を探して」とAIに頼んだ結果！都合の悪い反対意見を握りつぶして脆い論理を組む「確証バイアス増幅」の正体",
-   "url": "https://note.com/alix78/n/nf99c4cf24921",
-   "date": "2026-11-22",
-   "thumb": "https://assets.st-note.com/production/uploads/images/327958361/rectangle_large_type_2_700de34730b640522cec822a6d951395.png?width=800",
-   "author": "アリス｜AI検証ログ（note）",
-   "pick": "Claude推薦",
-   "ai": "その他",
-   "chapters": [],
-   "summary": "「自分の仮説に説得力を持たせるため、裏付けとなる先行研究や統計データをAIに集めてもらおう」レポートや企画書を作成する際、そう考えてAIに論理補強を頼んでいませんか？画面上に整然と並んだ強力な肯定論を読んだ瞬間、私は背筋が凍る絶望に襲われました。AIが集めてきたのは、私の主張に都合の良すぎるデータばかり。その裏で、学術界で常識とされている強力な反証データや致命的な反対意見が、綺麗さっぱり消去されていたのです。続きをみる"
-  },
-  {
-   "kind": "note",
    "title": "【組織のAI活用#308】会社でCopilotを使い始める人のための記事ガイド。無料のCopilot Chatでできることから、全社に広げるまで",
    "url": "https://note.com/green_ai/n/n5ecb0130e3df",
    "date": "2026-11-22",
@@ -2583,30 +2691,6 @@
    "summary": ""
   },
   {
-   "kind": "note",
-   "title": "SharePoint Onlineのストレージ容量はどこで確認する？上限の仕組みと容量不足時の対処方法",
-   "url": "https://note.com/sc_microsoft/n/ne2c17a10c359",
-   "date": "2026-11-20",
-   "thumb": "https://assets.st-note.com/production/uploads/images/338066344/rectangle_large_type_2_0527fe668718016cbbba9b07eab00aae.png?width=800",
-   "author": "ソフクリMicrosoft（note）",
-   "pick": "Claude推薦",
-   "ai": "Copilot",
-   "chapters": [],
-   "summary": "こんにちは。ソフトクリエイトのMAKIDAIです。普段はMicrosoft 365の利活用支援を担当しています。休日はマラソンやトレイルランニングを楽しんでいます。続きをみる"
-  },
-  {
-   "kind": "note",
-   "title": "【組織のAI活用#306】Google Meetの会議に、Claudeが参加者として入ってきた。Claude Meetingsを社内の会議で試した感想と、使う前に決めておくこと",
-   "url": "https://note.com/green_ai/n/nfd9e7aa208a4",
-   "date": "2026-11-20",
-   "thumb": "https://assets.st-note.com/production/uploads/images/338301844/rectangle_large_type_2_9541f13d6ac29cedede685b077652748.png?width=800",
-   "author": "寺田昇平｜組織のAI活用（note）",
-   "pick": "Claude推薦",
-   "ai": "Claude",
-   "chapters": [],
-   "summary": "こんにちは！寺田です。現在は、各社が実践的なAI活用を共有し合う、AI＆デジタル化推進コミュニティ「AI Digital Community (ADC)」の代表理事や、組織のAI活用を支援するプロダクトを提供するAI Portalize(株)の代表取締役を務めており、様々な側面から組織のAI活用をサポートしています！続きをみる"
-  },
-  {
    "kind": "youtube",
    "title": "【最新アプデ‼️】Gemini Notebookに遂にWebサイト作成機能が爆誕！かなり使えるので徹底解説",
    "url": "https://www.youtube.com/watch?v=2jONuhW8uP0",
@@ -2685,18 +2769,6 @@
    "date": "2026-11-16",
    "thumb": "https://i.ytimg.com/vi/6MnogGf-DEo/mqdefault.jpg",
    "author": "【さき】のAIでええやん。",
-   "pick": "Claude推薦",
-   "ai": "その他",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
-   "title": "【無料でOK‼️】AI秘書「Muse」㊙️神機能5選！めちゃくちゃ便利なので徹底解説",
-   "url": "https://www.youtube.com/watch?v=EBza5n0hKG8",
-   "date": "2026-11-16",
-   "thumb": "https://i.ytimg.com/vi/EBza5n0hKG8/mqdefault.jpg",
-   "author": "mikimiki web スクール",
    "pick": "Claude推薦",
    "ai": "その他",
    "chapters": [],
@@ -2944,18 +3016,6 @@
   },
   {
    "kind": "note",
-   "title": "「答えを教えない」から伸びる！高学年の学びを広げる Gemini 活用アイデア 5 選",
-   "url": "https://note.com/google_gemini/n/n476b80ff1b12",
-   "date": "2026-11-09",
-   "thumb": "https://assets.st-note.com/production/uploads/images/335516260/rectangle_large_type_2_87f0b05f28b3df548fe554ae32567b27.png?width=800",
-   "author": "Gemini公式（note）",
-   "pick": "Claude推薦",
-   "ai": "Gemini",
-   "chapters": [],
-   "summary": "こんにちは、Google の AI「Gemini（ジェミニ）」の公式 note 編集部です。小学校も高学年になると、お家での学習風景が少しずつ変わってきますよね。勉強する内容が難しくなり、「これ、どう説明したらいいんだろう」と言葉に詰まったり、良かれと思ったアドバイスに「わかってる！」と反発されてしまったり…。教え方や関わり方に、もやもやした経験がある保護者の方も多いのではないでしょうか？そこで今回は、教員歴 17 年、これまで 600 人以上の子どもたちと向き合ってきた現役小学校教師の方に、高学年ならではの「Ge"
-  },
-  {
-   "kind": "note",
    "title": "【11月企画】 ClaudeCodeの「秘書」、みんなで一緒に作りませんか？ 11月11日ライブで伴走します！",
    "url": "https://note.com/hituji1234/n/na80544d09647",
    "date": "2026-11-08",
@@ -3025,18 +3085,6 @@
    "ai": "Claude",
    "chapters": [],
    "summary": "AI と 3D プリンターを組み合わせたら、ものづくりがとても楽しくなりました。以前の私は、誰かが公開している 3D モデル（立体の設計データ）を探して印刷するのが主な使い方でした。自分にぴったりのものを作ろうとすると、モデリングに何時間も、手直しに何日もかかったからです。いまは作りたいものを Claude に話すだけで、印刷できる 3D モデルが出てきます。毎日の錠剤を 1 週間分そろえる道具も、持ち歩くマウス（トラックボール）のケースも、子どものための凝ったビー玉転がしも、すべて会話だけで作りました。続きをみる"
-  },
-  {
-   "kind": "note",
-   "title": "Gemini がもっと「自分好み」に。進化した「パーソナル インテリジェンス」の活用事例",
-   "url": "https://note.com/google_gemini/n/n9fe58c939552",
-   "date": "2026-11-06",
-   "thumb": "https://assets.st-note.com/production/uploads/images/334044709/rectangle_large_type_2_b083567540a0961ab575dce308258596.png?width=800",
-   "author": "Gemini公式（note）",
-   "pick": "Claude推薦",
-   "ai": "Gemini",
-   "chapters": [],
-   "summary": "こんにちは、Google の AI「Gemini（ジェミニ）」の公式 note 編集部です。「今日、何食べよう？」「あのお店、なんて名前だっけ？」「今度の旅行、何を準備しよう？」毎日のちょっとした迷いごと、自分で写真やメールをさかのぼって探すのは意外と手間ですよね。Gemini の「パーソナル インテリジェンス」なら、Google フォトや Gmail、YouTube、Google マップなど、ふだん使っているアプリの情報をまとめてふまえて、あなたに合った提案をしてくれます。自分のことを細かく伝えなくても、好みや予"
   },
   {
    "kind": "note",
@@ -3373,18 +3421,6 @@
    "ai": "Gemini",
    "chapters": [],
    "summary": "こんにちは、まじんです。Gemini アプリだけで、こんな動画が作れちゃいました。続きをみる"
-  },
-  {
-   "kind": "note",
-   "title": "【2026/10/19〜10/26】週刊AIニュース《PHPの重大な脆弱性「php2shell」、「AIが攻撃者より先に穴を見つけた」1週間。》",
-   "url": "https://note.com/chaen_channel/n/n4b9d1d08605a",
-   "date": "2026-10-26",
-   "thumb": "https://assets.st-note.com/production/uploads/images/328659697/rectangle_large_type_2_e8f46dcab0925f05528b52246c8e6e4b.png?width=800",
-   "author": "チャエン（note）",
-   "pick": "オーナー指定",
-   "ai": "その他",
-   "chapters": [],
-   "summary": "みなさん、こんにちは。チャエンです。（自己紹介はこちら）📣 今週は2つのお知らせ続きをみる"
   },
   {
    "kind": "youtube",
@@ -3724,18 +3760,6 @@
   },
   {
    "kind": "youtube",
-   "title": "【すぐ確認して】見つかったら取り返しがつかないCopilotのNG設定6選【 Copilot  / Excel / パワポ / Word 】【Copilot基本・使い方】",
-   "url": "https://www.youtube.com/watch?v=d8qZP6Q_MGE",
-   "date": "2026-10-13",
-   "thumb": "https://i.ytimg.com/vi/d8qZP6Q_MGE/mqdefault.jpg",
-   "author": "バレないAIの使い方ch",
-   "pick": "Claude推薦",
-   "ai": "Copilot",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
    "title": "【基礎】AI使いこなしてる会社のGoogleの最強AIのGemini×GeminiNotebookのAI神連携活用はこれやで！",
    "url": "https://www.youtube.com/watch?v=ogXMMIoc8vw",
    "date": "2026-10-12",
@@ -3904,18 +3928,6 @@
   },
   {
    "kind": "youtube",
-   "title": "【要注意】ChatGPT・Gemini・Claudeで絶対にやってはいけないNG行動5選",
-   "url": "https://www.youtube.com/watch?v=hVTl3J7VEcY",
-   "date": "2026-10-01",
-   "thumb": "https://i.ytimg.com/vi/hVTl3J7VEcY/mqdefault.jpg",
-   "author": "AIの中の人",
-   "pick": "Claude推薦",
-   "ai": "Claude",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
    "title": "【速報】Google最強AI「Gemini 4 Argon」登場！ChatGPT・Claudeを抜いて12項目で1位へ！",
    "url": "https://www.youtube.com/watch?v=PEvATTshTzM",
    "date": "2026-10-01",
@@ -4016,18 +4028,6 @@
    "url": "https://www.youtube.com/watch?v=A_D6OeCcd2Q",
    "date": "2026-09-26",
    "thumb": "https://i.ytimg.com/vi/A_D6OeCcd2Q/mqdefault.jpg",
-   "author": "ナオヤ@AIヲタク",
-   "pick": "Claude推薦",
-   "ai": "Gemini",
-   "chapters": [],
-   "summary": ""
-  },
-  {
-   "kind": "youtube",
-   "title": "【会議に出せない】Google最強AI「Gemini Notebook」が作った資料を 出せる資料 にする3つの壁を徹底解説【NotebookLM】",
-   "url": "https://www.youtube.com/watch?v=tXPrwV6gj64",
-   "date": "2026-09-25",
-   "thumb": "https://i.ytimg.com/vi/tXPrwV6gj64/mqdefault.jpg",
    "author": "ナオヤ@AIヲタク",
    "pick": "Claude推薦",
    "ai": "Gemini",
