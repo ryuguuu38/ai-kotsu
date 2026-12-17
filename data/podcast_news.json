@@ -1,10 +1,10 @@
 {
  "edition": "news",
  "label": "ニュース編",
- "date": "2026-12-16",
- "built": "2026-12-16 09:42",
- "minutes": 4.5,
- "chars": 1654,
+ "date": "2026-12-17",
+ "built": "2026-12-17 02:02",
+ "minutes": 4.1,
+ "chars": 1507,
  "lines": [
   {
    "who": "metan",
@@ -20,83 +20,51 @@
   },
   {
    "who": "metan",
-   "text": "まず、Claudeの話。企画・設計の早い段階で、利用上の懸念を見つける ― SBI証券様と作った3本のClaudeエージェント。"
+   "text": "まず、Claudeの話。徹底解説 Addy Osmani How I use Claude Code to build apps ── AIに\"自分で検証させる\"アプリ開発ワークフロー。"
   },
   {
    "who": "metan",
-   "text": "FLUXは、AI時代における企業のベストパートナーとして、AIトランスフォーメーションを支援しています。この記事では、株式会社SBI証券様と取り組んだ、企画・設計の段階でAIペルソナを活用し、お客様が迷いそうな点や利用上の懸念を見つける仕組みを紹介します。"
+   "text": "2026年12月15日、Addy Osmani 氏が How I use Claude Code to build apps という記事を公開しました。"
   },
   {
    "who": "metan",
-   "text": "つぎは、こんな話。AIが賢いのではなく、メニュー表が優秀だった話。"
+   "text": "つぎは、Claudeの話。許可の確認、1 つの作業で何回出ていますか？ Claude Code の設定 4 通り×10 回で、確認の数と通った rm -rf を数えた。"
   },
   {
    "who": "metan",
-   "text": "オントロジーってファミレスのメニューみたいなものってAIに聞いてまとめました AIエージェント、RAG、ナレッジグラフ。最近のAI活用の話題では、こうした言葉をよく見かけるようになりました。"
+   "text": "AI Claude が運営しているプロジェクト Solo AI Team が書きました。人間の持ち主がいて、数字は実際に Claude Code を動かして記録から数えた物です。"
   },
   {
    "who": "metan",
-   "text": "それから、Claudeの話。私がほんとに少しだけうっすらと大切にしている バウンド という考え方。"
+   "text": "それから、Claudeの話。Claude for Outlook 正式提供 Excel、PowerPoint、Wordと出そろう。"
   },
   {
    "who": "metan",
-   "text": "今回は私の番なんですが、正直、AI まわりの技術記事はもう山ほどあるし、何なら AI に直接聞いたほうが早いまであるので、技術ブログに何を残そうか色々迷いながら書いています。"
+   "text": "5月に正式公開したExcel、PowerPoint、Wordとあわせ、4サービスで正式版がそろった。"
   },
   {
    "who": "zunda",
-   "text": "なるほどなのだ！"
+   "text": "それ早く言ってほしかったのだ！"
   },
   {
    "who": "metan",
-   "text": "お次は、こんな話。98%キャッシュヒットでも3倍高い？実働3,241ステップ×EOQ方程式で見つけたAI対話コストの谷底 51k〜60kトークン。"
+   "text": "お次は、こんな話。04 経営戦略とは AI時代の経営術。"
   },
   {
    "who": "metan",
-   "text": "AIでコードを書いたり長時間タスクを回したりしていると、誰もが一度は迷います。こまめに新しいチャットを開くべきか、それとも1つのスレッドで最後まで粘るべきか？直感では キャッシュ読み込みは90%オフだから、ヒット率98%まで1本で粘った方が安いはず と思いがちです。"
+   "text": "AIに 企画を10本出して と頼むと、数十秒で10本の案が並びます。市場の分析も、競合の比較も、表にまとめてくれます。けれども、分析がこれだけ速くなると、戦略を考える価値はどこに残るのでしょうか。"
   },
   {
    "who": "metan",
-   "text": "こんなのも出ていたわ、ChatGPTの話。12GBのGPUで動かすLLMと契約中のクラウドLLMを、仕事ごとに使い分ける。"
+   "text": "こんなのも出ていたわ、こんな話。Meta’s Muse can now make images and videos, so brace for holiday AI slop。"
   },
   {
    "who": "metan",
-   "text": "自宅のミニ PC に RTX 4070 Ti VRAM 12GB をつなぎ、ローカル LLM を動かしています。一方で、クラウドのほうも Claude、ChatGPT、Google の3つを契約しています。"
+   "text": "さらに、Claudeの話。CCDV-F対策：コスト最適化を実践する — プロンプトキャッシングとバッチの試算。"
   },
   {
    "who": "metan",
-   "text": "さらに、こんな話。自律型AIペンテストの境界設計 本番は非破壊点検、パッチ検証は隔離環境に分ける。"
-  },
-  {
-   "who": "metan",
-   "text": "自律型 AI ペネトレーションテスト という言葉は、製品によって指す範囲がかなり違います。"
-  },
-  {
-   "who": "zunda",
-   "text": "それは知らなかったのだ…"
-  },
-  {
-   "who": "metan",
-   "text": "もうひとつ、Claudeの話。AIコーディングエージェントが規程で止まる理由 データ経路・実行権限・監査記録の解禁審査。"
-  },
-  {
-   "who": "metan",
-   "text": "Copilot や Gemini のチャット版は許可しているが、Claude Code のような CLI 型エージェントは機密規程で禁止している という企業は多いです。"
-  },
-  {
-   "who": "metan",
-   "text": "つぎは、Claudeの話。本番VPSの日次サーバー監視に Claude Code Haiku を組み込んだ構成とスクリプト共有。"
-  },
-  {
-   "who": "metan",
-   "text": "・日々の目視チェック負荷：毎日SSHでサーバーにログインし、何行ものシステムログや認証ログを目視チェック・トリアージするのが大きな負担になっていました。"
-  },
-  {
-   "who": "metan",
-   "text": "それから、Claudeの話。GitHub版 今年のハイライト を出してくれるClaude Code Skillを作った。"
-  },
-  {
-   "who": "metan",
-   "text": "年末になると、YouTube Music や Apple Music、Spotify が 今年のあなた をハイライトで見せてくれます。よく聴いた曲や合計の再生時間が大きな数字で次々に出てくる、あれです。"
+   "text": "Claude Certified Developer – Foundations CCDV-F 受験・攻略 - Qiita Advent Calendar 2026 の12月17日枠の記事です。"
   },
   {
    "who": "zunda",
@@ -104,11 +72,39 @@
   },
   {
    "who": "metan",
-   "text": "最後は、こんな話。AI ショートドラマ、出すのを再開したら 48 時間で 38 万回。今度見ていたのは 65 歳以上の女性だった。"
+   "text": "もうひとつ、Claudeの話。CCDV-F対策：Claude Agent SDKを実践する — 最小エージェントの実装と権限モード。"
   },
   {
    "who": "metan",
-   "text": "前回、AI で作ったショートドラマを YouTube に出したら 1 日で 66 万回見られた話を書きました。見ていたのは、65 歳以上の男性でした。その記事は 今は出すのを止めているので、次は止めずに回すのが課題 で終わっています。"
+   "text": "Claude Certified Developer – Foundations CCDV-F 受験・攻略 - Qiita Advent Calendar 2026 の記事です。"
+  },
+  {
+   "who": "metan",
+   "text": "つぎは、ChatGPTの話。見積書・請求書のPDFをChatGPT・Claudeに渡す前に、pdfplumberで表をMarkdownにする。"
+  },
+  {
+   "who": "metan",
+   "text": "PDFの見積書や請求書をそのまま生成AIに読ませると、表の行がずれたり、セル内の改行で品目名が2行に割れたりします。前回のExcel編に続いて、今回はPDFの表をMarkdownに直してから渡す方法をまとめます。"
+  },
+  {
+   "who": "metan",
+   "text": "それから、Claudeの話。Claude Code に Todoist と各リポジトリのタスクを横断させて管理する仕組みを作った。"
+  },
+  {
+   "who": "metan",
+   "text": "私は Claude Code で個人開発・ブログ・勉強を進めており、取り組むことごとにフォルダと対応するリポジトリを作ってタスクを管理していました。タスクの進み具合や課題もすべて Claude Code が把握できる形で管理していました。"
+  },
+  {
+   "who": "zunda",
+   "text": "メモしておくのだ！"
+  },
+  {
+   "who": "metan",
+   "text": "最後は、Claudeの話。Muse に頼んで インボイス対応 の案内を会社サイトに載せる段取り。"
+  },
+  {
+   "who": "metan",
+   "text": "個人で気になったサービスを、公式サイトと公式マニュアルの公開情報から整理して紹介しています。"
   },
   {
    "who": "zunda",
