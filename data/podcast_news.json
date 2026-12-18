@@ -1,10 +1,10 @@
 {
  "edition": "news",
  "label": "ニュース編",
- "date": "2026-12-17",
- "built": "2026-12-17 02:02",
- "minutes": 4.1,
- "chars": 1507,
+ "date": "2026-12-18",
+ "built": "2026-12-18 01:12",
+ "minutes": 3.6,
+ "chars": 1343,
  "lines": [
   {
    "who": "metan",
@@ -20,79 +20,67 @@
   },
   {
    "who": "metan",
-   "text": "まず、Claudeの話。徹底解説 Addy Osmani How I use Claude Code to build apps ── AIに\"自分で検証させる\"アプリ開発ワークフロー。"
+   "text": "まず、Claudeの話。Claude Code と話していて あの発言に戻りたい を mod で解決した 一覧ペイン＋クリックでジャンプ。"
   },
   {
    "who": "metan",
-   "text": "2026年12月15日、Addy Osmani 氏が How I use Claude Code to build apps という記事を公開しました。"
+   "text": "つぎは、こんな話。ATgoの 画面認識型AIテスト を使ってみた ローコード×AIでテストの保守を減らす。"
   },
   {
    "who": "metan",
-   "text": "つぎは、Claudeの話。許可の確認、1 つの作業で何回出ていますか？ Claude Code の設定 4 通り×10 回で、確認の数と通った rm -rf を数えた。"
+   "text": "RGS株式会社で、テスト自動化ツール ATgo の開発とサポートを担当している山縣です。テスト自動化では、人が手で行っていたテストの操作と確認を、ツールが代わりに行います。ツールが操作するには、どこを押すかを前もって指定しておく必要があります。"
   },
   {
    "who": "metan",
-   "text": "AI Claude が運営しているプロジェクト Solo AI Team が書きました。人間の持ち主がいて、数字は実際に Claude Code を動かして記録から数えた物です。"
+   "text": "それから、こんな話。Markdownファイルが、AI時代の負債に？ Googleが提案する ナレッジ標準化 の一手。"
   },
   {
    "who": "metan",
-   "text": "それから、Claudeの話。Claude for Outlook 正式提供 Excel、PowerPoint、Wordと出そろう。"
-  },
-  {
-   "who": "metan",
-   "text": "5月に正式公開したExcel、PowerPoint、Wordとあわせ、4サービスで正式版がそろった。"
+   "text": "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット Open Knowledge Format を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。"
   },
   {
    "who": "zunda",
-   "text": "それ早く言ってほしかったのだ！"
+   "text": "さっそく試すのだ！"
   },
   {
    "who": "metan",
-   "text": "お次は、こんな話。04 経営戦略とは AI時代の経営術。"
+   "text": "お次は、ChatGPTの話。Jグランツの補助金APIをMCPサーバーにした：AIに うちが使える補助金 を探させる。"
   },
   {
    "who": "metan",
-   "text": "AIに 企画を10本出して と頼むと、数十秒で10本の案が並びます。市場の分析も、競合の比較も、表にまとめてくれます。けれども、分析がこれだけ速くなると、戦略を考える価値はどこに残るのでしょうか。"
+   "text": "デジタル庁の補助金電子申請システム Jグランツ には、補助金の情報を取れる公開APIがあります。これをMCPサーバーにして、ClaudeやChatGPTなどのAIから 東京都の従業員20人の会社が使える、募集中の省エネの補助金は？"
   },
   {
    "who": "metan",
-   "text": "こんなのも出ていたわ、こんな話。Meta’s Muse can now make images and videos, so brace for holiday AI slop。"
+   "text": "こんなのも出ていたわ、こんな話。たまった未読メールとメルマガを片づける 受信箱の整理メモ をAIと作る スマホのAIに貼るだけの指示書。"
   },
   {
    "who": "metan",
-   "text": "さらに、Claudeの話。CCDV-F対策：コスト最適化を実践する — プロンプトキャッシングとバッチの試算。"
+   "text": "スマホのメールアプリを開くと、赤い丸の中に未読の件数がずらっと並んでいて、そっと閉じてしまうことはありませんか。"
   },
   {
    "who": "metan",
-   "text": "Claude Certified Developer – Foundations CCDV-F 受験・攻略 - Qiita Advent Calendar 2026 の12月17日枠の記事です。"
+   "text": "さらに、こんな話。India’s deep tech ambitions collide with its VCs’ risk appetite。"
   },
   {
    "who": "zunda",
-   "text": "頭に入れておくのだ！"
+   "text": "地味に効きそうなのだ！"
   },
   {
    "who": "metan",
-   "text": "もうひとつ、Claudeの話。CCDV-F対策：Claude Agent SDKを実践する — 最小エージェントの実装と権限モード。"
+   "text": "もうひとつ、こんな話。Quoting Gilad Edelman。"
   },
   {
    "who": "metan",
-   "text": "Claude Certified Developer – Foundations CCDV-F 受験・攻略 - Qiita Advent Calendar 2026 の記事です。"
+   "text": "つぎは、ChatGPTの話。Muse と Claude ChatGPT を MCP で連携する方法 — Offhand でタスクを渡し合う。"
   },
   {
    "who": "metan",
-   "text": "つぎは、ChatGPTの話。見積書・請求書のPDFをChatGPT・Claudeに渡す前に、pdfplumberで表をMarkdownにする。"
+   "text": "それから、Claudeの話。Claude Opus 5.6 API リリース日予測と検証レシピ：Opus 5.5 65%オフ実装・Prompt Caching空応答対策。"
   },
   {
    "who": "metan",
-   "text": "PDFの見積書や請求書をそのまま生成AIに読ませると、表の行がずれたり、セル内の改行で品目名が2行に割れたりします。前回のExcel編に続いて、今回はPDFの表をMarkdownに直してから渡す方法をまとめます。"
-  },
-  {
-   "who": "metan",
-   "text": "それから、Claudeの話。Claude Code に Todoist と各リポジトリのタスクを横断させて管理する仕組みを作った。"
-  },
-  {
-   "who": "metan",
-   "text": "私は Claude Code で個人開発・ブログ・勉強を進めており、取り組むことごとにフォルダと対応するリポジトリを作ってタスクを管理していました。タスクの進み具合や課題もすべて Claude Code が把握できる形で管理していました。"
+   "text": "1. まず結論：Claude Opus 5.6 API はいつ出る？"
   },
   {
    "who": "zunda",
@@ -100,11 +88,11 @@
   },
   {
    "who": "metan",
-   "text": "最後は、Claudeの話。Muse に頼んで インボイス対応 の案内を会社サイトに載せる段取り。"
+   "text": "最後は、Claudeの話。Claude on Amazon Bedrock を組織に配る 3 つの方式を整理する ― ccwb Claude apps gateway Amazon Bedrock Gateway 2026年12月版。"
   },
   {
    "who": "metan",
-   "text": "個人で気になったサービスを、公式サイトと公式マニュアルの公開情報から整理して紹介しています。"
+   "text": "KDDIアイレット株式会社 Advent Calendar 2026 の 18 日目の記事です。はじめに Claude Code や Claude Desktop を Amazon Bedrock 経由で社内に配ろうとすると、必ず次の問いにぶつかります。"
   },
   {
    "who": "zunda",
