@@ -1,10 +1,10 @@
 {
  "edition": "news",
  "label": "ニュース編",
- "date": "2026-12-18",
- "built": "2026-12-18 01:12",
- "minutes": 3.6,
- "chars": 1343,
+ "date": "2026-12-19",
+ "built": "2026-12-19 01:00",
+ "minutes": 5.0,
+ "chars": 1850,
  "lines": [
   {
    "who": "metan",
@@ -20,67 +20,27 @@
   },
   {
    "who": "metan",
-   "text": "まず、Claudeの話。Claude Code と話していて あの発言に戻りたい を mod で解決した 一覧ペイン＋クリックでジャンプ。"
+   "text": "まず、ChatGPTの話。社内メールをChatGPT・Claudeに要約させる前に、メールアドレスと電話番号をPythonで伏せる。"
   },
   {
    "who": "metan",
-   "text": "つぎは、こんな話。ATgoの 画面認識型AIテスト を使ってみた ローコード×AIでテストの保守を減らす。"
+   "text": "取引先とのメールをAIに要約させたり、返信文を下書きさせたりする前に、メールアドレスや電話番号を仮の値に置き換えておきます。AIの回答を受け取ったら元の値に戻します。Excel編・PDF編に続く、AIに渡す前の下ごしらえの3本目です。"
   },
   {
    "who": "metan",
-   "text": "RGS株式会社で、テスト自動化ツール ATgo の開発とサポートを担当している山縣です。テスト自動化では、人が手で行っていたテストの操作と確認を、ツールが代わりに行います。ツールが操作するには、どこを押すかを前もって指定しておく必要があります。"
+   "text": "つぎは、Claudeの話。MCPサーバーを動かすところまでは行けたが、認証と本番運用をどう設計すればいいか分からないバックエンドエンジニアへ。Pythonで基盤を一から組み立てて学べる一冊。"
   },
   {
    "who": "metan",
-   "text": "それから、こんな話。Markdownファイルが、AI時代の負債に？ Googleが提案する ナレッジ標準化 の一手。"
+   "text": "サンプルのMCPサーバーは手元で動いた。でも、社内のシステムとつなぐ段になると、認証はどうするのか、通信方式は何を選ぶのか、本番でどう運用するのかが一気に重くなる。ここを曖昧にしたまま進めると、PoCで終わるか、あとからセキュリティの指摘で作り直しになりやすい。"
   },
   {
    "who": "metan",
-   "text": "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット Open Knowledge Format を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。"
-  },
-  {
-   "who": "zunda",
-   "text": "さっそく試すのだ！"
+   "text": "それから、Geminiの話。Google、 Gemini Helium 発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供。"
   },
   {
    "who": "metan",
-   "text": "お次は、ChatGPTの話。Jグランツの補助金APIをMCPサーバーにした：AIに うちが使える補助金 を探させる。"
-  },
-  {
-   "who": "metan",
-   "text": "デジタル庁の補助金電子申請システム Jグランツ には、補助金の情報を取れる公開APIがあります。これをMCPサーバーにして、ClaudeやChatGPTなどのAIから 東京都の従業員20人の会社が使える、募集中の省エネの補助金は？"
-  },
-  {
-   "who": "metan",
-   "text": "こんなのも出ていたわ、こんな話。たまった未読メールとメルマガを片づける 受信箱の整理メモ をAIと作る スマホのAIに貼るだけの指示書。"
-  },
-  {
-   "who": "metan",
-   "text": "スマホのメールアプリを開くと、赤い丸の中に未読の件数がずらっと並んでいて、そっと閉じてしまうことはありませんか。"
-  },
-  {
-   "who": "metan",
-   "text": "さらに、こんな話。India’s deep tech ambitions collide with its VCs’ risk appetite。"
-  },
-  {
-   "who": "zunda",
-   "text": "地味に効きそうなのだ！"
-  },
-  {
-   "who": "metan",
-   "text": "もうひとつ、こんな話。Quoting Gilad Edelman。"
-  },
-  {
-   "who": "metan",
-   "text": "つぎは、ChatGPTの話。Muse と Claude ChatGPT を MCP で連携する方法 — Offhand でタスクを渡し合う。"
-  },
-  {
-   "who": "metan",
-   "text": "それから、Claudeの話。Claude Opus 5.6 API リリース日予測と検証レシピ：Opus 5.5 65%オフ実装・Prompt Caching空応答対策。"
-  },
-  {
-   "who": "metan",
-   "text": "1. まず結論：Claude Opus 5.6 API はいつ出る？"
+   "text": "Googleは、処理速度とコスト効率を重視した新AIモデル Gemini Helium を発表した。Gemini 4 Hydrogen の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。"
   },
   {
    "who": "zunda",
@@ -88,11 +48,67 @@
   },
   {
    "who": "metan",
-   "text": "最後は、Claudeの話。Claude on Amazon Bedrock を組織に配る 3 つの方式を整理する ― ccwb Claude apps gateway Amazon Bedrock Gateway 2026年12月版。"
+   "text": "お次は、こんな話。AIを使って初めて気付いた、自分は部下に適切なフィードバックをしていたのだろうか。"
   },
   {
    "who": "metan",
-   "text": "KDDIアイレット株式会社 Advent Calendar 2026 の 18 日目の記事です。はじめに Claude Code や Claude Desktop を Amazon Bedrock 経由で社内に配ろうとすると、必ず次の問いにぶつかります。"
+   "text": "これではダメだ もう一度やり直してくれ 。AIとの対話を通じて、上司に求められるフィードバックの本質を考える。かつて部下に もう一度やり直してくれ と指示していた自分。今、AIに対して同じことを言っている。"
+  },
+  {
+   "who": "metan",
+   "text": "こんなのも出ていたわ、Claudeの話。Claude DesktopのQuick writeで開発メモを音声入力する前に確認したいこと。"
+  },
+  {
+   "who": "metan",
+   "text": "2026年12月17日付の告知で、AnthropicはClaude Desktopの音声入力機能 Quick write をベータとして順次提供中と案内しました。開発メモやPRの下書きを口頭で作り、対応するアプリのテキスト欄に入力できます。"
+  },
+  {
+   "who": "metan",
+   "text": "さらに、Claudeの話。Claude Projects 並列実行がTeam Enterpriseでベータ開始——企業でのAI活用が変わる3つの使い方 2026年12月速報。"
+  },
+  {
+   "who": "metan",
+   "text": "2026年12月第1週、AnthropicはClaude ProjectsのTeamおよびEnterpriseプランで、1つのプロジェクト内で複数のリクエストを個別スレッドとして並列実行できる機能をベータ提供開始した。"
+  },
+  {
+   "who": "zunda",
+   "text": "さっそく試すのだ！"
+  },
+  {
+   "who": "metan",
+   "text": "もうひとつ、こんな話。個人開発 分野の全体像をグラフで掴み、LLMとのチャットで定着させる学習アプリを作った話。"
+  },
+  {
+   "who": "metan",
+   "text": "AXLBIT株式会社の草開 @wbelucky です。新しい分野を勉強していると、ある単語を調べたのに、その定義の中にまた分からない単語が出てくる、ということがよくあります。"
+  },
+  {
+   "who": "metan",
+   "text": "つぎは、こんな話。快活CLUBでローカルLLM同士を朝まで戦わせてみた話。"
+  },
+  {
+   "who": "metan",
+   "text": "2026年9月、快活CLUBに泊まったときの話です。せっかくPCがあるんだし、ローカルLLMでも動かしてみるか どうせなら1つ動かすだけでは面白くないので、AI同士で戦わせてみることにしました。"
+  },
+  {
+   "who": "metan",
+   "text": "それから、Claudeの話。エンジニア講師が考える、非エンジニアのためのITパスポート試験対策勉強の方針まとめ。"
+  },
+  {
+   "who": "metan",
+   "text": "Qiita Advent Calendar 2026 俺の2026年 のDay11です。仕上げは AI との協働でやっています。筆者が研修用に書きためたメモを AI Claude と読みやすく整理し、内容は筆者が確認しています。"
+  },
+  {
+   "who": "zunda",
+   "text": "地味に効きそうなのだ！"
+  },
+  {
+   "who": "metan",
+   "text": "最後は、Claudeの話。AIを使って理想通りの3Dモデルを作るために工夫したこと Claude Code・Codex うんこゲームセンター。"
+  },
+  {
+   "who": "metan",
+   "text": "個人開発をしているサンジモニカと申します。うんこをモチーフとした、たくさんのミニゲームを作っています。先日その中に、 うんこころがし というゲームを追加しました。"
   },
   {
    "who": "zunda",
