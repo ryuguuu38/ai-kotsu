@@ -1,10 +1,10 @@
 {
  "edition": "gemini",
  "label": "Gemini編",
- "date": "2026-12-22",
- "built": "2026-12-22 03:00",
- "minutes": 4.5,
- "chars": 1647,
+ "date": "2026-12-23",
+ "built": "2026-12-23 01:57",
+ "minutes": 4.3,
+ "chars": 1604,
  "lines": [
   {
    "who": "metan",
@@ -20,23 +20,23 @@
   },
   {
    "who": "metan",
-   "text": "1つ目。最初にやるべき3つの設定 カスタム指示・Memory・Gem。"
+   "text": "1つ目。スプレッドシートは ドライブから追加 で渡す URL貼り付けはNG。"
   },
   {
    "who": "zunda",
-   "text": "へえ、それで？"
+   "text": "気になるのだ！"
   },
   {
    "who": "metan",
-   "text": "Geminiは設定しない人ほど損をする。この3つを入れるだけで前置きを書く手間が消える。"
+   "text": "共有URLをチャットに貼っても正しく読めない。必ずチャット画面の ドライブから追加 を使う。"
   },
   {
    "who": "zunda",
-   "text": "どうしてそうなるのだ？"
+   "text": "理由が知りたいのだ！"
   },
   {
    "who": "metan",
-   "text": "初期状態は本来の使い勝手を抑えた挙動になっている。設定は1回で済み、効果はずっと続く。"
+   "text": "読んでくれない 中身が違う の典型的な原因。渡し方を変えるだけで解決する。"
   },
   {
    "who": "zunda",
@@ -48,43 +48,43 @@
   },
   {
    "who": "metan",
-   "text": "1、カスタム指示に 自分の職種・相手・出力形式 を固定する。"
+   "text": "1、チャット画面の ドライブから追加 を押す。"
   },
   {
    "who": "metan",
-   "text": "2、設定 Personal Intelligence Memory をオンにし、Gmail・カレンダー連携を許可。"
+   "text": "2、対象のスプレッドシートを選ぶ。"
   },
   {
    "who": "metan",
-   "text": "3、よく使う業務はGem 自分専用ボット にする。"
+   "text": "3、そのうえで質問する。"
   },
   {
    "who": "zunda",
-   "text": "それ早く言ってほしかったのだ！"
+   "text": "うわ、損してたのだ…"
   },
   {
    "who": "metan",
-   "text": "出どころは、やらないと損するGeminiの3つの初期設定の全手順 @Sokichi Hoshino ね。"
+   "text": "出どころは、Geminiにスプシを読み込ませる時の注意点と仕組み @apartment labo ね。"
   },
   {
    "who": "metan",
-   "text": "2つ目。カスタム指示に 全肯定をやめて と書く。"
+   "text": "2つ目。文章はCanvasで作り、固まってからドキュメントに書き出す。"
   },
   {
    "who": "zunda",
-   "text": "中身を教えてほしいのだ！"
+   "text": "へえ、それで？"
   },
   {
    "who": "metan",
-   "text": "褒めてくるだけのAIを、改善点を出す相談相手に変える一文。"
+   "text": "AIと対話しながらCanvasで下書きし、形になったらGoogleドキュメントへ。手戻りが減る。"
   },
   {
    "who": "zunda",
-   "text": "理由が知りたいのだ！"
+   "text": "どうしてそうなるのだ？"
   },
   {
    "who": "metan",
-   "text": "初期状態のGeminiは肯定しがち。壁打ち相手として使うなら、ここを潰しておく価値が高い。"
+   "text": "最初からドキュメントで書くと、直すたびに体裁が崩れる。Canvasは書き直し前提の場所として使う。"
   },
   {
    "who": "zunda",
@@ -92,35 +92,39 @@
   },
   {
    "who": "metan",
-   "text": "2段階よ。"
+   "text": "3段階よ。"
   },
   {
    "who": "metan",
-   "text": "1、設定のカスタム指示を開く。"
+   "text": "1、Canvasで下書きする。"
   },
   {
    "who": "metan",
-   "text": "2、肯定を禁止し、改善点を必ず出すよう書く。"
+   "text": "2、この段落をもっと簡潔に ここに具体例を追加 と部分指示する。"
+  },
+  {
+   "who": "metan",
+   "text": "3、内容が固まったらGoogleドキュメントに書き出す。"
   },
   {
    "who": "zunda",
-   "text": "頭に入れておくのだ！"
+   "text": "地味に効きそうなのだ！"
   },
   {
    "who": "metan",
-   "text": "出どころは、Geminiのカスタム指示 @ai jitan ね。"
+   "text": "出どころは、GeminiのCanvasで文書作成 @nin222 ね。"
   },
   {
    "who": "metan",
-   "text": "3つ目。会社のGeminiとChrome拡張で 自分専用エージェント を作る。"
+   "text": "3つ目。スプレッドシートをカンバン・ダッシュボードに変える Sheets Canvas。"
   },
   {
    "who": "zunda",
-   "text": "それ、何がすごいのだ？"
+   "text": "詳しく聞きたいのだ！"
   },
   {
    "who": "metan",
-   "text": "高機能な有料エージェントを使わなくても、手元の組み合わせで似たことができるという実験記事。"
+   "text": "表のデータを進捗別カードやグラフに組み替えられる。カードを動かすと元のセルも変わる。"
   },
   {
    "who": "zunda",
@@ -128,7 +132,7 @@
   },
   {
    "who": "metan",
-   "text": "会社の制約で新しいツールを入れられない人向けの現実解。既にあるものだけで組む。"
+   "text": "集計表を見やすい形にするために別ツールを入れる必要がなくなる。元データと連動するのが強い。"
   },
   {
    "who": "zunda",
@@ -140,23 +144,23 @@
   },
   {
    "who": "metan",
-   "text": "1、会社で許可されているGeminiを使う。"
+   "text": "1、スプレッドシートのサイドパネル・挿入メニュー・下部バーから キャンバスを作成。"
   },
   {
    "who": "metan",
-   "text": "2、Chrome拡張と組み合わせる。"
+   "text": "2、進捗別に並べ替える／件数や期限をグラフにする。"
   },
   {
    "who": "metan",
-   "text": "3、自分の業務に合わせて役割を固定する。"
+   "text": "3、※新規作成は英語UI環境でのみ可能 2026年時点。"
   },
   {
    "who": "zunda",
-   "text": "地味に効きそうなのだ！"
+   "text": "なるほどなのだ！"
   },
   {
    "who": "metan",
-   "text": "出どころは、会社のGeminiとChrome拡張で 自分専用エージェント を作ってみた話──Gemini Sparkの再現 ね。"
+   "text": "出どころは、Googleスプレッドシートの表を、カンバンやダッシュボードに変える方法 @mirai spark ね。"
   },
   {
    "who": "metan",
@@ -164,11 +168,23 @@
   },
   {
    "who": "metan",
-   "text": "1本目は、Gemini公式 noteさんの記事。自分の強みって何だろう？ 仕事と学びの振り返りを Gemini と始めよう。"
+   "text": "1本目は、Gemini公式 noteさんの記事。AIで広がった2026 やりたいを諦めない！Gemini と新しい一歩を踏み出した 5 人の記録。"
   },
   {
    "who": "zunda",
-   "text": "詳しく聞きたいのだ！"
+   "text": "どんな内容なのだ？"
+  },
+  {
+   "who": "metan",
+   "text": "こんにちは。Google の AI Gemini の公式 note 編集部です。現在、Google と note では、投稿コンテスト AIで広がった2026 を開催しています。2027 年 1 月 3 日 日 の締め切りまで、あと少しとなりました。続きをみる。"
+  },
+  {
+   "who": "metan",
+   "text": "2本目は、Gemini公式 noteさんの記事。自分の強みって何だろう？ 仕事と学びの振り返りを Gemini と始めよう。"
+  },
+  {
+   "who": "zunda",
+   "text": "中身を教えてほしいのだ！"
   },
   {
    "who": "metan",
@@ -176,35 +192,15 @@
   },
   {
    "who": "metan",
-   "text": "2本目は、AI marketさんの動画。Gemini Helium Googleの新AIモデルが全員に公開 Hydrogenと同じ料金で出力4割減・コーディング最大2倍速。"
-  },
-  {
-   "who": "metan",
-   "text": "3本目は、AI marketさんの動画。Gemini Helium Googleの新AIは何がすごい？ 出力4割減・最大2倍速・料金はHydrogenのまま。"
-  },
-  {
-   "who": "metan",
-   "text": "4本目は、あいまる iPhone×AIさんの動画。Gemini無料活用術 長いPDFも一瞬！必要な情報だけAIに聞く方法。"
-  },
-  {
-   "who": "metan",
    "text": "最後に、今日のニュースから気になったものだけ。"
   },
   {
    "who": "metan",
-   "text": "まず、Geminiの話。Geminiが無料で使える は半分本当。公式CLIの読み方。"
+   "text": "まず、Geminiの話。Google DeepMind、AIエージェントの操作を実行直前に点検する仕組みを導入 ほか 2026年12月23日のAIニュースまとめ。"
   },
   {
    "who": "metan",
-   "text": "つぎは、Geminiの話。70 of our most helpful tips and prompts of 2026。"
-  },
-  {
-   "who": "zunda",
-   "text": "見出しだけでも、流れは分かるのだ。"
-  },
-  {
-   "who": "metan",
-   "text": "最後は、Geminiの話。Another AI employee leaves Google over frontier pacing concerns。"
+   "text": "最後は、Geminiの話。Google got Gemini back to the frontier。"
   },
   {
    "who": "zunda",
@@ -225,8 +221,8 @@
  ],
  "credit": "VOICEVOX:ずんだもん / 四国めたん",
  "tip_ids": [
-  "gemini-004",
-  "gemini-005",
-  "gemini-006"
+  "gemini-007",
+  "gemini-008",
+  "gemini-009"
  ]
 }
