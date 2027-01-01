@@ -1,10 +1,10 @@
 {
  "edition": "gemini",
  "label": "Gemini編",
- "date": "2026-12-31",
- "built": "2026-12-31 02:09",
- "minutes": 4.1,
- "chars": 1500,
+ "date": "2027-01-01",
+ "built": "2027-01-01 02:26",
+ "minutes": 3.6,
+ "chars": 1349,
  "lines": [
   {
    "who": "metan",
@@ -20,67 +20,15 @@
   },
   {
    "who": "metan",
-   "text": "1つ目。Deep Research は 目的・範囲・形式・仮説 の4点セットで投げる。"
+   "text": "1つ目。最初にやるべき3つの設定 カスタム指示・Memory・Gem。"
   },
   {
    "who": "zunda",
-   "text": "へえ、それで？"
+   "text": "中身を教えてほしいのだ！"
   },
   {
    "who": "metan",
-   "text": "調べたいテーマだけ投げるとぼやける。4点を書くとレポートの質が跳ね上がる。"
-  },
-  {
-   "who": "zunda",
-   "text": "理由が知りたいのだ！"
-  },
-  {
-   "who": "metan",
-   "text": "Deep Research は調査計画から立てる。その計画の質が、4点を書いたかどうかで決まる。"
-  },
-  {
-   "who": "zunda",
-   "text": "手順を頼むのだ！"
-  },
-  {
-   "who": "metan",
-   "text": "4段階よ。"
-  },
-  {
-   "who": "metan",
-   "text": "1、目的 何を判断したいのか を書く。"
-  },
-  {
-   "who": "metan",
-   "text": "2、範囲 国・期間・対象企業規模 を絞る。"
-  },
-  {
-   "who": "metan",
-   "text": "3、出力形式 表・章立て・文字数 を指定する。"
-  },
-  {
-   "who": "metan",
-   "text": "4、自分の仮説を添える 検証する形で組み立ててくれる。"
-  },
-  {
-   "who": "zunda",
-   "text": "地味に効きそうなのだ！"
-  },
-  {
-   "who": "metan",
-   "text": "出どころは、Gemini Deep Researchの使い方 パンハウス インサイト ね。"
-  },
-  {
-   "who": "metan",
-   "text": "2つ目。Gems で自分専用の担当者を作っておく。"
-  },
-  {
-   "who": "zunda",
-   "text": "どんな内容なのだ？"
-  },
-  {
-   "who": "metan",
-   "text": "毎回貼っている長いプロンプトを Gem の裏側に仕込む。以降は用件だけ打てばいい。"
+   "text": "Geminiは設定しない人ほど損をする。この3つを入れるだけで前置きを書く手間が消える。"
   },
   {
    "who": "zunda",
@@ -88,7 +36,99 @@
   },
   {
    "who": "metan",
-   "text": "あのプロンプトどこだっけ を探す時間が消える。ChatGPTのプロジェクトに相当する機能。"
+   "text": "初期状態は本来の使い勝手を抑えた挙動になっている。設定は1回で済み、効果はずっと続く。"
+  },
+  {
+   "who": "zunda",
+   "text": "手順を頼むのだ！"
+  },
+  {
+   "who": "metan",
+   "text": "3段階よ。"
+  },
+  {
+   "who": "metan",
+   "text": "1、カスタム指示に 自分の職種・相手・出力形式 を固定する。"
+  },
+  {
+   "who": "metan",
+   "text": "2、設定 Personal Intelligence Memory をオンにし、Gmail・カレンダー連携を許可。"
+  },
+  {
+   "who": "metan",
+   "text": "3、よく使う業務はGem 自分専用ボット にする。"
+  },
+  {
+   "who": "zunda",
+   "text": "うわ、損してたのだ…"
+  },
+  {
+   "who": "metan",
+   "text": "出どころは、やらないと損するGeminiの3つの初期設定の全手順 @Sokichi Hoshino ね。"
+  },
+  {
+   "who": "metan",
+   "text": "2つ目。カスタム指示に 全肯定をやめて と書く。"
+  },
+  {
+   "who": "zunda",
+   "text": "詳しく聞きたいのだ！"
+  },
+  {
+   "who": "metan",
+   "text": "褒めてくるだけのAIを、改善点を出す相談相手に変える一文。"
+  },
+  {
+   "who": "zunda",
+   "text": "理由が知りたいのだ！"
+  },
+  {
+   "who": "metan",
+   "text": "初期状態のGeminiは肯定しがち。壁打ち相手として使うなら、ここを潰しておく価値が高い。"
+  },
+  {
+   "who": "zunda",
+   "text": "具体的にはどうするのだ？"
+  },
+  {
+   "who": "metan",
+   "text": "2段階よ。"
+  },
+  {
+   "who": "metan",
+   "text": "1、設定のカスタム指示を開く。"
+  },
+  {
+   "who": "metan",
+   "text": "2、肯定を禁止し、改善点を必ず出すよう書く。"
+  },
+  {
+   "who": "zunda",
+   "text": "頭に入れておくのだ！"
+  },
+  {
+   "who": "metan",
+   "text": "出どころは、Geminiのカスタム指示 @ai jitan ね。"
+  },
+  {
+   "who": "metan",
+   "text": "3つ目。会社のGeminiとChrome拡張で 自分専用エージェント を作る。"
+  },
+  {
+   "who": "zunda",
+   "text": "気になるのだ！"
+  },
+  {
+   "who": "metan",
+   "text": "高機能な有料エージェントを使わなくても、手元の組み合わせで似たことができるという実験記事。"
+  },
+  {
+   "who": "zunda",
+   "text": "なんで効くのだ？"
+  },
+  {
+   "who": "metan",
+   "text": "会社の制約で新しいツールを入れられない人向けの現実解。既にあるものだけで組む。"
   },
   {
    "who": "zunda",
@@ -100,71 +140,23 @@
   },
   {
    "who": "metan",
-   "text": "1、Gemini の左メニューから Gem を新規作成。"
+   "text": "1、会社で許可されているGeminiを使う。"
   },
   {
    "who": "metan",
-   "text": "2、役割・前提・口調・禁止事項をカスタム指示に書く。"
+   "text": "2、Chrome拡張と組み合わせる。"
   },
   {
    "who": "metan",
-   "text": "3、よく使う資料を添付しておく。"
+   "text": "3、自分の業務に合わせて役割を固定する。"
   },
   {
    "who": "zunda",
-   "text": "それ早く言ってほしかったのだ！"
+   "text": "地味に効きそうなのだ！"
   },
   {
    "who": "metan",
-   "text": "出どころは、Geminiの神機能3選 Deep Research・Canvas・Gemの使い方 ね。"
-  },
-  {
-   "who": "metan",
-   "text": "3つ目。調査元に Gmail・ドライブ・NotebookLM を指定できる。"
-  },
-  {
-   "who": "zunda",
-   "text": "詳しく聞きたいのだ！"
-  },
-  {
-   "who": "metan",
-   "text": "2026年から、ネット検索だけでなく自分の資料も調査対象にできるようになった。"
-  },
-  {
-   "who": "zunda",
-   "text": "なんで効くのだ？"
-  },
-  {
-   "who": "metan",
-   "text": "社内資料＋世の中の情報 を1本のレポートにできる。ここを知らない人が多い。"
-  },
-  {
-   "who": "zunda",
-   "text": "具体的にはどうするのだ？"
-  },
-  {
-   "who": "metan",
-   "text": "3段階よ。"
-  },
-  {
-   "who": "metan",
-   "text": "1、Deep Research を開始する前に情報源を選ぶ。"
-  },
-  {
-   "who": "metan",
-   "text": "2、Gmail・Google ドライブ・アップロードファイル・NotebookLM を追加。"
-  },
-  {
-   "who": "metan",
-   "text": "3、社内資料と公開情報を突き合わせて差分を出して と指示する。"
-  },
-  {
-   "who": "zunda",
-   "text": "さっそく試すのだ！"
-  },
-  {
-   "who": "metan",
-   "text": "出どころは、Gemini Deep Researchの使い方 2026年最新 ね。"
+   "text": "出どころは、会社のGeminiとChrome拡張で 自分専用エージェント を作ってみた話──Gemini Sparkの再現 ね。"
   },
   {
    "who": "metan",
@@ -172,19 +164,15 @@
   },
   {
    "who": "metan",
-   "text": "1本目は、AI marketさんの動画。Gemini 暗号破りを頼んだらどうなる？ Googleが新対策を開始 shorts。"
+   "text": "1本目は、AI marketさんの動画。Google Gemini 暗号破りを止める新対策がスタート 何が止まる？ 勉強や守る仕事は今までどおり。"
   },
   {
    "who": "metan",
-   "text": "2本目は、SHIFT AI ニュースさんの動画。PC閉じてもOK GeminiのTask機能 リモートコンピュータ でExcel・毎日のレポートを完全自動化。"
+   "text": "2本目は、AI marketさんの動画。Gemini 暗号破りを頼んだらどうなる？ Googleが新対策を開始 shorts。"
   },
   {
    "who": "metan",
-   "text": "3本目は、さき のAIでええやん。さんの動画。基礎 初心者が使うべきGoogleのAIのGemini最新モデルheliumの特徴と神機能3選紹介するで！。"
-  },
-  {
-   "who": "metan",
-   "text": "4本目は、AI marketさんの動画。Google Antigravity スマホアプリが登場 AIエージェントをスマホから動かせる・Android と iOS で配信開始。"
+   "text": "3本目は、mikimiki web スクールさんの動画。最新版 Geminiの神設定・機能8選！2027年はこれをやって超効率化！。"
   },
   {
    "who": "metan",
@@ -192,11 +180,11 @@
   },
   {
    "who": "metan",
-   "text": "まず、Geminiの話。Log.047：大晦日の V2A専用機 と、静かなログの置き場所。"
+   "text": "まず、Geminiの話。Gemini の出力トークン削減率を応答ログで計算する 打ち切りと思考トークンの扱い方。"
   },
   {
    "who": "metan",
-   "text": "つぎは、Geminiの話。Googleの SAIF Secure AI Framework をざっくり整理してみた。"
+   "text": "つぎは、Geminiの話。2027年予祝 Geminiに朝井リョウ風に評価頂いた元旦。"
   },
   {
    "who": "zunda",
@@ -204,7 +192,7 @@
   },
   {
    "who": "metan",
-   "text": "最後は、Geminiの話。米Google、 Gemini 4 の2モデルでコード流出 クラウドテスト環境への不正侵入で。"
+   "text": "最後は、Geminiの話。Log.047：大晦日の V2A専用機 と、静かなログの置き場所。"
   },
   {
    "who": "zunda",
@@ -225,8 +213,8 @@
  ],
  "credit": "VOICEVOX:ずんだもん / 四国めたん",
  "tip_ids": [
-  "gemini-001",
-  "gemini-002",
-  "gemini-003"
+  "gemini-004",
+  "gemini-005",
+  "gemini-006"
  ]
 }
